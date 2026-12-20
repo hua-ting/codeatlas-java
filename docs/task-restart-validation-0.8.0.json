@@ -1,0 +1,7 @@
+{
+  "interruptedRecord": "SERVER_RESTART",
+  "retry": "SUCCEEDED",
+  "checkedUtc": "2026-12-09T06:26:48.0389600Z",
+  "retryOf": "429abf4b-4e64-4bd5-a09a-201b91260868",
+  "persistedTasks": 16
+}

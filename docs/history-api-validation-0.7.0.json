@@ -1,0 +1,149 @@
+{
+  "applicationVersion": "0.7.0",
+  "generatedUtc": "2026-12-09T03:41:37.027Z",
+  "snapshotCount": 14,
+  "listingMs": 577,
+  "diagnostics": [],
+  "snapshots": [
+    {
+      "snapshotId": "2043dbb4c6993b6f11174e53e5c4a50e43448b2b5ebe978d932006a2113e9fb5",
+      "repositoryName": "shop",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 5,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "28f5f6482b0377146aeba5f77dbba75b8c9fb4c3b7acc2de690a4728db1a34e8",
+      "repositoryName": "complete",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 6,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "2a495d402361cf56fca969a183a4ac6a0fcdbb0cb497164c7ddf9fe54fad91c6",
+      "repositoryName": "dependency-demo",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 1,
+      "dependencyCount": 1,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "39f722197750d72902eaf6b42381f0250dfe306267dbd8ede0bb13a384f48731",
+      "repositoryName": "spring-petclinic",
+      "analyzerVersion": "0.2.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 65,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "56868e4853c9da69720db9d291559c9d2ec77c3e436ec5811bd29f72551c6c33",
+      "repositoryName": "shop",
+      "analyzerVersion": "0.5.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 5,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "62e718274c5cbdc10fffd0a69efb6f8cd4e3472f3e9ce7d9838901dc3df750b8",
+      "repositoryName": "complete",
+      "analyzerVersion": "0.2.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 6,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "75c78c032405ac2e201d15cea4b0fe83755c3dd55caf2ea70760b84e98dd5de3",
+      "repositoryName": "dependency-demo",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 1,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "b35ee258df66f7628d3e77443b368fa6a74774f8236592d78e82792a99eec6a5",
+      "repositoryName": "shop",
+      "analyzerVersion": "0.2.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 5,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "c11f41976191637bf97835ea75402cdd1257ce059a833cee23d26cec5bad986d",
+      "repositoryName": "repository-demo",
+      "analyzerVersion": "0.4.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 1,
+      "dependencyCount": 33,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "c5c6baa25e2b6d2e6af3df1aea3991f17b7477bf1a10fc1eb609e55ad815b307",
+      "repositoryName": "spring-petclinic",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 65,
+      "dependencyCount": 33,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "c901db145162e06e257f9000f3cb8de4da84f8016ce01408c2ee330c9a12534c",
+      "repositoryName": "spring-petclinic",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 65,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "d5908fbd51141621d7f324058b9e86174ade471eebe29c458950ae401b4bf0d3",
+      "repositoryName": "resolution",
+      "analyzerVersion": "0.3.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 1,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "eb78b231905b0a770170b0999ad26dc698d536847ffbdd64b5befe0a61e12f3d",
+      "repositoryName": "shop",
+      "analyzerVersion": "0.6.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 5,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    },
+    {
+      "snapshotId": "efceea364c0760151cbea928de9e6c80c3661905caaaab8607ac5d1c4a5c4c1a",
+      "repositoryName": "resolution",
+      "analyzerVersion": "0.2.0",
+      "timeKnown": false,
+      "sourceKnown": false,
+      "fileCount": 1,
+      "dependencyCount": 0,
+      "navigationChecked": true
+    }
+  ]
+}

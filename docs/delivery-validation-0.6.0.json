@@ -1,0 +1,18 @@
+{
+  "checkedUtc": "2026-12-09T01:23:13.188Z",
+  "port": 8087,
+  "analyzerVersion": "0.6.0",
+  "oldSnapshotsChecked": 13,
+  "oldVersions": {
+    "0.3.0": 7,
+    "0.2.0": 4,
+    "0.5.0": 1,
+    "0.4.0": 1
+  },
+  "oldSnapshotsUnchanged": true,
+  "newSnapshot": "eb78b231905b0a770170b0999ad26dc698d536847ffbdd64b5befe0a61e12f3d",
+  "entryPaths": 1,
+  "pathSteps": 2,
+  "staticAppMatchesSource": true,
+  "jarSha256": "4d0795ad8d157a0d6fd7037b6eb4c11c01f3267324c750d37a699530fde4608c"
+}

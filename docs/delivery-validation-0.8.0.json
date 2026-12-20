@@ -1,0 +1,13 @@
+{
+  "applicationVersion": "0.8.0",
+  "checkedUtc": "2026-12-09T06:32:07.920Z",
+  "port": 8087,
+  "oldSnapshotsUnchanged": 14,
+  "staticFilesMatchSource": true,
+  "asyncSubmitStatus": 202,
+  "acceptedMs": 91,
+  "taskResult": "SUCCEEDED",
+  "browserTaskOpenAndReload": true,
+  "pageErrors": [],
+  "jarSha256": "d15d491cca58d6169655aa1e3aca2f494567a6a4ee524f02643ea1a1b003a8b9"
+}

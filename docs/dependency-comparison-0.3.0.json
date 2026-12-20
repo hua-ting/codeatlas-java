@@ -1,0 +1,3358 @@
+{
+  "analyzerVersion": "0.3.0",
+  "generatedUtc": "2026-12-08T08:25:29.137Z",
+  "samples": {
+    "shop": {
+      "snapshotId": "2043dbb4c6993b6f11174e53e5c4a50e43448b2b5ebe978d932006a2113e9fb5",
+      "nodes": 8,
+      "callSites": 2,
+      "callEdges": 4,
+      "reasons": {
+        "JAVA_DECLARATION": 2,
+        "NO_IMPLEMENTATION_CANDIDATE": 1,
+        "SPRING_CANDIDATE": 1
+      },
+      "dependencies": [],
+      "evidence": {
+        "ranges": 8,
+        "traces": 1
+      }
+    },
+    "resolution": {
+      "snapshotId": "d5908fbd51141621d7f324058b9e86174ade471eebe29c458950ae401b4bf0d3",
+      "nodes": 14,
+      "callSites": 7,
+      "callEdges": 8,
+      "reasons": {
+        "JAVA_DECLARATION": 4,
+        "SPRING_CANDIDATE": 1,
+        "EXTERNAL_DECLARATION": 1,
+        "SYMBOL_NOT_FOUND": 1,
+        "AMBIGUOUS_OVERLOAD": 1
+      },
+      "dependencies": [],
+      "evidence": {
+        "ranges": 14,
+        "traces": 1
+      }
+    },
+    "gs-rest-service/complete": {
+      "snapshotId": "28f5f6482b0377146aeba5f77dbba75b8c9fb4c3b7acc2de690a4728db1a34e8",
+      "nodes": 4,
+      "callSites": 3,
+      "callEdges": 3,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 2,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "dependencies": [],
+      "evidence": {
+        "ranges": 4,
+        "traces": 1
+      }
+    },
+    "spring-petclinic": {
+      "snapshotId": "c901db145162e06e257f9000f3cb8de4da84f8016ce01408c2ee330c9a12534c",
+      "nodes": 111,
+      "callSites": 248,
+      "callEdges": 255,
+      "reasons": {
+        "SYMBOL_NOT_FOUND": 135,
+        "JAVA_DECLARATION": 74,
+        "EXTERNAL_DECLARATION": 39,
+        "NO_IMPLEMENTATION_CANDIDATE": 7
+      },
+      "dependencies": [],
+      "evidence": {
+        "ranges": 111,
+        "traces": 17
+      }
+    }
+  },
+  "comparison": {
+    "sampleCommit": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+    "dependencySelection": "Compile API subset from Spring Boot 4.2.0 BOM; not a runnable application classpath",
+    "before": {
+      "snapshotId": "c901db145162e06e257f9000f3cb8de4da84f8016ce01408c2ee330c9a12534c",
+      "nodes": 111,
+      "callSites": 248,
+      "callEdges": 255,
+      "reasons": {
+        "SYMBOL_NOT_FOUND": 135,
+        "JAVA_DECLARATION": 74,
+        "EXTERNAL_DECLARATION": 39,
+        "NO_IMPLEMENTATION_CANDIDATE": 7
+      },
+      "dependencies": []
+    },
+    "after": {
+      "snapshotId": "c5c6baa25e2b6d2e6af3df1aea3991f17b7477bf1a10fc1eb609e55ad815b307",
+      "nodes": 111,
+      "callSites": 248,
+      "callEdges": 258,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 164,
+        "JAVA_DECLARATION": 84,
+        "NO_IMPLEMENTATION_CANDIDATE": 10
+      },
+      "dependencies": [
+        {
+          "name": "antlr4-runtime-4.13.2.jar",
+          "sha256": "dd3e8a13a2d669bf84fb8d834de35ce4875f27157698d206241ec8488aadcaf7",
+          "sizeBytes": 326307,
+          "classCount": 215,
+          "multiRelease": false
+        },
+        {
+          "name": "attoparser-2.0.10.RELEASE.jar",
+          "sha256": "8e85ebd7cd6a3e894c8745fe30779943c1d0a6214201f9a053238fc82e9893fa",
+          "sizeBytes": 259536,
+          "classCount": 147,
+          "multiRelease": false
+        },
+        {
+          "name": "cache-api-1.1.1.jar",
+          "sha256": "9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+          "sizeBytes": 51281,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "commons-logging-1.4.0.jar",
+          "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc",
+          "sizeBytes": 75828,
+          "classCount": 26,
+          "multiRelease": true
+        },
+        {
+          "name": "jakarta.activation-api-2.1.4.jar",
+          "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004",
+          "sizeBytes": 67380,
+          "classCount": 45,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.annotation-api-3.0.0.jar",
+          "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2",
+          "sizeBytes": 26378,
+          "classCount": 16,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.persistence-api-3.2.0.jar",
+          "sha256": "be8a26b0e75c84c1b7600f759256fbc68d60333d89ec0ce3f784fc3ffa09aa8c",
+          "sizeBytes": 195939,
+          "classCount": 226,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.validation-api-3.1.1.jar",
+          "sha256": "63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab",
+          "sizeBytes": 106136,
+          "classCount": 143,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.xml.bind-api-4.0.5.jar",
+          "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216",
+          "sizeBytes": 131219,
+          "classCount": 108,
+          "multiRelease": false
+        },
+        {
+          "name": "javassist-3.33.0-GA.jar",
+          "sha256": "1620478adc5f4d2eccd356e59513c270f1508bed53ce75deffb3107b7b43db2c",
+          "sizeBytes": 772302,
+          "classCount": 407,
+          "multiRelease": false
+        },
+        {
+          "name": "jspecify-1.0.1.jar",
+          "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+          "sizeBytes": 3064,
+          "classCount": 4,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-commons-1.18.0.jar",
+          "sha256": "5cdeac0b935d3d669f5f10c7e5eca4150dc20c4f31681efb9052d2a384b2f8b0",
+          "sizeBytes": 51335,
+          "classCount": 32,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-observation-1.18.0.jar",
+          "sha256": "b79fc1c35c67623ec4c40c5a6b50409c2c8085bc8d3b82267be09b96b9ccec77",
+          "sizeBytes": 83848,
+          "classCount": 61,
+          "multiRelease": false
+        },
+        {
+          "name": "ognl-3.4.17.jar",
+          "sha256": "9929910f6352a6bbc188e945ca88342964b55a1b956296bf65df55565b45f0e8",
+          "sizeBytes": 298374,
+          "classCount": 173,
+          "multiRelease": false
+        },
+        {
+          "name": "slf4j-api-2.0.20.jar",
+          "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
+          "sizeBytes": 70255,
+          "classCount": 55,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-aop-7.1.0.jar",
+          "sha256": "30832db7b40fe67a264b8a07734c731826d39c5cf7f3094371031ef2cd57932d",
+          "sizeBytes": 429580,
+          "classCount": 275,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-beans-7.1.0.jar",
+          "sha256": "1bca5ec9840bd3d1d3b528170161c2eb263cb2614fdf07be433a023d826d4e8a",
+          "sizeBytes": 951681,
+          "classCount": 475,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-4.2.0.jar",
+          "sha256": "8c74737b2d6cc9fd3f7c8d0f7677fdef8e7b18ba484de571f867720e09f30661",
+          "sizeBytes": 1395854,
+          "classCount": 796,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-autoconfigure-4.2.0.jar",
+          "sha256": "08457337540344ea3878ed3d20d9a576f8392b4850b3147ca42e13d10f59d488",
+          "sizeBytes": 374044,
+          "classCount": 239,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-cache-4.2.0.jar",
+          "sha256": "d644a275175f34820b5e6891ae1d7ddf5d278783bed450a818b27de6c8475733",
+          "sizeBytes": 83593,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-7.1.0.jar",
+          "sha256": "f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+          "sizeBytes": 1409159,
+          "classCount": 828,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-support-7.1.0.jar",
+          "sha256": "e43a8d9c978adecb48be00f4ef334208cd852671fc5629eb46a3ce582d34ebb8",
+          "sizeBytes": 177783,
+          "classCount": 96,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-core-7.1.0.jar",
+          "sha256": "f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+          "sizeBytes": 2076285,
+          "classCount": 1188,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-data-commons-4.2.0.jar",
+          "sha256": "18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+          "sizeBytes": 1779174,
+          "classCount": 1039,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-data-jpa-4.2.0.jar",
+          "sha256": "4ba12dc4beda526115fd1202d3706748dc837fc8c58863eedaf48767f3c58457",
+          "sizeBytes": 2213799,
+          "classCount": 1070,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-expression-7.1.0.jar",
+          "sha256": "8f17a06baf7087911469dbcccc723ba4744cf4e5a0af0dc55af5dcb713a9d20e",
+          "sizeBytes": 332838,
+          "classCount": 153,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-jdbc-7.1.0.jar",
+          "sha256": "9d2929524c910394e4a1f66c16dd447f9a601eba2a534e5d0b94314e5568305d",
+          "sizeBytes": 491425,
+          "classCount": 292,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-orm-7.1.0.jar",
+          "sha256": "384674afd01296ec0f113cbac8e5866eda6e545417de2a9ca8403ae65efa2c67",
+          "sizeBytes": 232342,
+          "classCount": 92,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-tx-7.1.0.jar",
+          "sha256": "3a0ad69661225aa20f0d824b23da86a281e6ae42d26ff79c304db3c4c211cf13",
+          "sizeBytes": 293071,
+          "classCount": 197,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-web-7.1.0.jar",
+          "sha256": "ef4359e641b60aeeb5d3d2cdb0de7d0bad1f37a5f2e47c51b908539475d5f833",
+          "sizeBytes": 2304989,
+          "classCount": 1309,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-webmvc-7.1.0.jar",
+          "sha256": "0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+          "sizeBytes": 1102205,
+          "classCount": 517,
+          "multiRelease": false
+        },
+        {
+          "name": "thymeleaf-3.1.7.RELEASE.jar",
+          "sha256": "3b10820d4b81f227c26a77426b376197fe2d2572dbae8007a7c48227a3cb5c02",
+          "sizeBytes": 964460,
+          "classCount": 583,
+          "multiRelease": false
+        },
+        {
+          "name": "unbescape-1.1.8.RELEASE.jar",
+          "sha256": "b02195dca9c3b83dcc74234f25ed7eedceacf8f75904f984bc54fc4bb0e926d0",
+          "sizeBytes": 178926,
+          "classCount": 69,
+          "multiRelease": false
+        }
+      ]
+    },
+    "evidence": {
+      "ranges": 111,
+      "traces": 17
+    },
+    "changedSites": 135,
+    "changes": [
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java",
+        "line": 33,
+        "column": 3,
+        "expression": "SpringApplication.run(PetClinicApplication.class, args)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.boot.SpringApplication.run(java.lang.Class<?>, java.lang.String...)",
+            "origin": "spring-boot-4.2.0.jar@8c74737b2d6cc9fd3f7c8d0f7677fdef8e7b18ba484de571f867720e09f30661",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 37,
+        "column": 3,
+        "expression": "hints.resources().registerPattern(\"db/*\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ResourceHints.registerPattern(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 37,
+        "column": 3,
+        "expression": "hints.resources()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.resources()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 38,
+        "column": 3,
+        "expression": "hints.resources().registerPattern(\"db/*/*\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ResourceHints.registerPattern(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 38,
+        "column": 3,
+        "expression": "hints.resources()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.resources()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 39,
+        "column": 3,
+        "expression": "hints.resources().registerPattern(\"messages/*\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ResourceHints.registerPattern(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 39,
+        "column": 3,
+        "expression": "hints.resources()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.resources()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 40,
+        "column": 3,
+        "expression": "hints.resources().registerPattern(\"mysql-default-conf\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ResourceHints.registerPattern(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 40,
+        "column": 3,
+        "expression": "hints.resources()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.resources()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 41,
+        "column": 3,
+        "expression": "hints.reflection().registerType(BaseEntity.class, typeHint -> typeHint.withJavaSerialization(true))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(java.lang.Class<?>, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 41,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 41,
+        "column": 65,
+        "expression": "typeHint.withJavaSerialization(true)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withJavaSerialization(boolean)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 42,
+        "column": 3,
+        "expression": "hints.reflection().registerType(Person.class, typeHint -> typeHint.withJavaSerialization(true))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(java.lang.Class<?>, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 42,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 42,
+        "column": 61,
+        "expression": "typeHint.withJavaSerialization(true)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withJavaSerialization(boolean)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 43,
+        "column": 3,
+        "expression": "hints.reflection().registerType(Vet.class, typeHint -> typeHint.withJavaSerialization(true))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(java.lang.Class<?>, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 43,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 43,
+        "column": 58,
+        "expression": "typeHint.withJavaSerialization(true)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withJavaSerialization(boolean)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 44,
+        "column": 3,
+        "expression": "hints.reflection().registerType(TypeReference.of(Temporals.class), typeHint -> typeHint.withMethod(\"format\", List.of(TypeReference.of(Temporal.class), TypeReference.of(String.class)), ExecutableMode.INVOKE))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(org.springframework.aot.hint.TypeReference, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 44,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 45,
+        "column": 18,
+        "expression": "TypeReference.of(Temporals.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 45,
+        "column": 65,
+        "expression": "typeHint.withMethod(\"format\", List.of(TypeReference.of(Temporal.class), TypeReference.of(String.class)), ExecutableMode.INVOKE)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withMethod(java.lang.String, java.util.List<org.springframework.aot.hint.TypeReference>, org.springframework.aot.hint.ExecutableMode)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 46,
+        "column": 6,
+        "expression": "List.of(TypeReference.of(Temporal.class), TypeReference.of(String.class))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.util.List.of(E, E)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 46,
+        "column": 14,
+        "expression": "TypeReference.of(Temporal.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 46,
+        "column": 48,
+        "expression": "TypeReference.of(String.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 47,
+        "column": 3,
+        "expression": "hints.reflection().registerType(TypeReference.of(Strings.class), typeHint -> typeHint.withMethod(\"listJoin\", List.of(TypeReference.of(List.class), TypeReference.of(String.class)), ExecutableMode.INVOKE))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(org.springframework.aot.hint.TypeReference, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 47,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 48,
+        "column": 18,
+        "expression": "TypeReference.of(Strings.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 48,
+        "column": 63,
+        "expression": "typeHint.withMethod(\"listJoin\", List.of(TypeReference.of(List.class), TypeReference.of(String.class)), ExecutableMode.INVOKE)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withMethod(java.lang.String, java.util.List<org.springframework.aot.hint.TypeReference>, org.springframework.aot.hint.ExecutableMode)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 49,
+        "column": 6,
+        "expression": "List.of(TypeReference.of(List.class), TypeReference.of(String.class))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.util.List.of(E, E)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 49,
+        "column": 14,
+        "expression": "TypeReference.of(List.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 49,
+        "column": 44,
+        "expression": "TypeReference.of(String.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 50,
+        "column": 3,
+        "expression": "hints.reflection().registerType(TypeReference.of(Numbers.class), typeHint -> typeHint.withMethod(\"sequence\", List.of(TypeReference.of(Integer.class), TypeReference.of(Integer.class)), ExecutableMode.INVOKE))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.ReflectionHints.registerType(org.springframework.aot.hint.TypeReference, java.util.function.Consumer<org.springframework.aot.hint.TypeHint.Builder>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 50,
+        "column": 3,
+        "expression": "hints.reflection()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.RuntimeHints.reflection()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 51,
+        "column": 18,
+        "expression": "TypeReference.of(Numbers.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 51,
+        "column": 63,
+        "expression": "typeHint.withMethod(\"sequence\", List.of(TypeReference.of(Integer.class), TypeReference.of(Integer.class)), ExecutableMode.INVOKE)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeHint.Builder.withMethod(java.lang.String, java.util.List<org.springframework.aot.hint.TypeReference>, org.springframework.aot.hint.ExecutableMode)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 52,
+        "column": 6,
+        "expression": "List.of(TypeReference.of(Integer.class), TypeReference.of(Integer.class))",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.util.List.of(E, E)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 52,
+        "column": 14,
+        "expression": "TypeReference.of(Integer.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+        "line": 52,
+        "column": 47,
+        "expression": "TypeReference.of(Integer.class)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.aot.hint.TypeReference.of(java.lang.Class<?>)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName()).append(\"address\", this.address).append(\"city\", this.city).append(\"telephone\", this.telephone).toString()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.toString()",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName()).append(\"address\", this.address).append(\"city\", this.city).append(\"telephone\", this.telephone)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName()).append(\"address\", this.address).append(\"city\", this.city)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName()).append(\"address\", this.address)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName()).append(\"firstName\", this.getFirstName())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew()).append(\"lastName\", this.getLastName())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId()).append(\"new\", this.isNew())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, boolean)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 161,
+        "column": 10,
+        "expression": "new ToStringCreator(this).append(\"id\", this.getId())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.core.style.ToStringCreator.append(java.lang.String, java.lang.Object)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 178,
+        "column": 3,
+        "expression": "Assert.notNull(petId, \"Pet identifier must not be null!\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.Assert.notNull(java.lang.Object, java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 179,
+        "column": 3,
+        "expression": "Assert.notNull(visit, \"Visit must not be null!\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.Assert.notNull(java.lang.Object, java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "line": 183,
+        "column": 3,
+        "expression": "Assert.notNull(pet, \"Invalid Pet identifier!\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.Assert.notNull(java.lang.Object, java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 61,
+        "column": 3,
+        "expression": "dataBinder.setAllowedFields(\"firstName\", \"lastName\", \"address\", \"city\", \"telephone\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.DataBinder.setAllowedFields(java.lang.String...)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 79,
+        "column": 7,
+        "expression": "result.hasErrors()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.hasErrors()",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 80,
+        "column": 4,
+        "expression": "redirectAttributes.addFlashAttribute(\"error\", \"There was an error in creating the owner.\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 84,
+        "column": 3,
+        "expression": "this.owners.save(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.repository.CrudRepository.save(S)",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 85,
+        "column": 3,
+        "expression": "redirectAttributes.addFlashAttribute(\"message\", \"New Owner Created\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 107,
+        "column": 31,
+        "expression": "findPaginatedForOwnersLastName(page, lastName)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.owner.OwnerController.findPaginatedForOwnersLastName(int, java.lang.String)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.owner.OwnerController.findPaginatedForOwnersLastName(int, java.lang.String)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 108,
+        "column": 26,
+        "expression": "Math.max(ownersResults.getTotalPages(), 1)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.lang.Math.max(int, int)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 108,
+        "column": 35,
+        "expression": "ownersResults.getTotalPages()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalPages()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 109,
+        "column": 4,
+        "expression": "redirectAttributes.addAttribute(\"page\", 1)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 111,
+        "column": 5,
+        "expression": "redirectAttributes.addAttribute(\"lastName\", lastName)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 116,
+        "column": 7,
+        "expression": "ownersResults.isEmpty()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.util.Streamable.isEmpty()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 118,
+        "column": 4,
+        "expression": "result.rejectValue(\"lastName\", \"notFound\", \"not found\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 122,
+        "column": 7,
+        "expression": "ownersResults.getTotalElements()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalElements()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 124,
+        "column": 12,
+        "expression": "ownersResults.iterator().next()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.util.Iterator.next()",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 124,
+        "column": 12,
+        "expression": "ownersResults.iterator()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.lang.Iterable.iterator()",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 129,
+        "column": 10,
+        "expression": "addPaginationModel(page, model, ownersResults)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.owner.OwnerController.addPaginationModel(int, org.springframework.ui.Model, org.springframework.data.domain.Page<org.springframework.samples.petclinic.owner.Owner>)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.owner.OwnerController.addPaginationModel(int, org.springframework.ui.Model, org.springframework.data.domain.Page<org.springframework.samples.petclinic.owner.Owner>)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 133,
+        "column": 28,
+        "expression": "paginated.getContent()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Slice.getContent()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 134,
+        "column": 3,
+        "expression": "model.addAttribute(\"currentPage\", page)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 135,
+        "column": 3,
+        "expression": "model.addAttribute(\"totalPages\", paginated.getTotalPages())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 135,
+        "column": 36,
+        "expression": "paginated.getTotalPages()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalPages()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 136,
+        "column": 3,
+        "expression": "model.addAttribute(\"totalItems\", paginated.getTotalElements())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 136,
+        "column": 36,
+        "expression": "paginated.getTotalElements()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalElements()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 137,
+        "column": 3,
+        "expression": "model.addAttribute(\"listOwners\", listOwners)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 144,
+        "column": 23,
+        "expression": "PageRequest.of(validatedPage - 1, pageSize)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.PageRequest.of(int, int)",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 145,
+        "column": 10,
+        "expression": "owners.findByLastNameStartingWith(lastname, pageable)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(java.lang.String, org.springframework.data.domain.Pageable)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(java.lang.String, org.springframework.data.domain.Pageable)"
+          },
+          {
+            "reason": "NO_IMPLEMENTATION_CANDIDATE",
+            "signature": "org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(java.lang.String, org.springframework.data.domain.Pageable)",
+            "origin": null,
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 156,
+        "column": 7,
+        "expression": "result.hasErrors()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.hasErrors()",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 157,
+        "column": 4,
+        "expression": "redirectAttributes.addFlashAttribute(\"error\", \"There was an error in updating the owner.\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 162,
+        "column": 4,
+        "expression": "result.rejectValue(\"id\", \"mismatch\", \"The owner ID in the form does not match the URL.\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 163,
+        "column": 4,
+        "expression": "redirectAttributes.addFlashAttribute(\"error\", \"Owner ID mismatch. Please try again.\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 168,
+        "column": 3,
+        "expression": "this.owners.save(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.repository.CrudRepository.save(S)",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 169,
+        "column": 3,
+        "expression": "redirectAttributes.addFlashAttribute(\"message\", \"Owner Values Updated\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "line": 184,
+        "column": 3,
+        "expression": "mav.addObject(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.ModelAndView.addObject(java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 91,
+        "column": 3,
+        "expression": "dataBinder.setAllowedFields(\"firstName\", \"lastName\", \"address\", \"city\", \"telephone\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.DataBinder.setAllowedFields(java.lang.String...)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 96,
+        "column": 3,
+        "expression": "dataBinder.setValidator(new PetValidator())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.DataBinder.setValidator(org.springframework.validation.Validator)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 97,
+        "column": 3,
+        "expression": "dataBinder.setAllowedFields(\"name\", \"birthDate\", \"type\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.DataBinder.setAllowedFields(java.lang.String...)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 111,
+        "column": 7,
+        "expression": "StringUtils.hasText(pet.getName())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.StringUtils.hasText(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 112,
+        "column": 4,
+        "expression": "result.rejectValue(\"name\", \"duplicate\", \"already exists\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 117,
+        "column": 4,
+        "expression": "result.rejectValue(\"birthDate\", \"typeMismatch.birthDate\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 120,
+        "column": 7,
+        "expression": "result.hasErrors()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.hasErrors()",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 126,
+        "column": 4,
+        "expression": "this.owners.saveAndFlush(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.jpa.repository.JpaRepository.saveAndFlush(S)",
+            "origin": "spring-data-jpa-4.2.0.jar@4ba12dc4beda526115fd1202d3706748dc837fc8c58863eedaf48767f3c58457",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 129,
+        "column": 9,
+        "expression": "isDuplicatePetNameViolation(ex)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.owner.PetController.isDuplicatePetNameViolation(org.springframework.dao.DataIntegrityViolationException)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.owner.PetController.isDuplicatePetNameViolation(org.springframework.dao.DataIntegrityViolationException)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 132,
+        "column": 4,
+        "expression": "result.rejectValue(\"name\", \"duplicate\", \"already exists\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 135,
+        "column": 3,
+        "expression": "redirectAttributes.addFlashAttribute(\"message\", \"New Pet has been Added\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 151,
+        "column": 7,
+        "expression": "StringUtils.hasText(petName)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.StringUtils.hasText(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 154,
+        "column": 5,
+        "expression": "result.rejectValue(\"name\", \"duplicate\", \"already exists\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 160,
+        "column": 4,
+        "expression": "result.rejectValue(\"birthDate\", \"typeMismatch.birthDate\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 163,
+        "column": 7,
+        "expression": "result.hasErrors()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.hasErrors()",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 171,
+        "column": 9,
+        "expression": "isDuplicatePetNameViolation(ex)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.owner.PetController.isDuplicatePetNameViolation(org.springframework.dao.DataIntegrityViolationException)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.owner.PetController.isDuplicatePetNameViolation(org.springframework.dao.DataIntegrityViolationException)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 174,
+        "column": 4,
+        "expression": "result.rejectValue(\"name\", \"duplicate\", \"already exists\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 177,
+        "column": 3,
+        "expression": "redirectAttributes.addFlashAttribute(\"message\", \"Pet details has been edited\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 188,
+        "column": 3,
+        "expression": "Assert.state(id != null, \"'pet.getId()' must not be null\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.Assert.state(boolean, java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 199,
+        "column": 3,
+        "expression": "this.owners.saveAndFlush(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.jpa.repository.JpaRepository.saveAndFlush(S)",
+            "origin": "spring-data-jpa-4.2.0.jar@4ba12dc4beda526115fd1202d3706748dc837fc8c58863eedaf48767f3c58457",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "line": 203,
+        "column": 20,
+        "expression": "ex.getMessage()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.lang.Throwable.getMessage()",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "line": 43,
+        "column": 8,
+        "expression": "StringUtils.hasText(name)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.util.StringUtils.hasText(java.lang.String)",
+            "origin": "spring-core-7.1.0.jar@f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "line": 44,
+        "column": 4,
+        "expression": "errors.rejectValue(\"name\", REQUIRED, REQUIRED)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "line": 47,
+        "column": 4,
+        "expression": "errors.rejectValue(\"name\", \"size\", \"Name must be no more than 30 characters\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "line": 52,
+        "column": 4,
+        "expression": "errors.rejectValue(\"type\", REQUIRED, REQUIRED)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "line": 57,
+        "column": 4,
+        "expression": "errors.rejectValue(\"birthDate\", REQUIRED, REQUIRED)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "line": 53,
+        "column": 3,
+        "expression": "dataBinder.setAllowedFields(\"date\", \"description\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.DataBinder.setAllowedFields(java.lang.String...)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "line": 101,
+        "column": 4,
+        "expression": "result.rejectValue(\"date\", \"typeMismatch.visitDate\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.rejectValue(java.lang.String, java.lang.String)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "line": 104,
+        "column": 7,
+        "expression": "result.hasErrors()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.validation.Errors.hasErrors()",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "line": 109,
+        "column": 3,
+        "expression": "this.owners.save(owner)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.repository.CrudRepository.save(S)",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "line": 110,
+        "column": 3,
+        "expression": "redirectAttributes.addFlashAttribute(\"message\", \"Your visit has been booked\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addFlashAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+        "line": 37,
+        "column": 16,
+        "expression": "cm.createCache(\"vets\", cacheConfiguration())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "javax.cache.CacheManager.createCache(java.lang.String, C)",
+            "origin": "cache-api-1.1.1.jar@9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+        "line": 37,
+        "column": 39,
+        "expression": "cacheConfiguration()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration()",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.system.CacheConfiguration.cacheConfiguration()"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+        "line": 50,
+        "column": 10,
+        "expression": "new MutableConfiguration<>().setStatisticsEnabled(true)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "javax.cache.configuration.MutableConfiguration.setStatisticsEnabled(boolean)",
+            "origin": "cache-api-1.1.1.jar@9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+        "line": 50,
+        "column": 3,
+        "expression": "resolver.setDefaultLocale(Locale.ENGLISH)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.i18n.AbstractLocaleResolver.setDefaultLocale(java.util.Locale)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+        "line": 61,
+        "column": 3,
+        "expression": "interceptor.setParamName(\"lang\")",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.i18n.LocaleChangeInterceptor.setParamName(java.lang.String)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+        "line": 62,
+        "column": 3,
+        "expression": "registry.addInterceptor(interceptor)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.config.annotation.InterceptorRegistry.addInterceptor(org.springframework.web.servlet.HandlerInterceptor)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 48,
+        "column": 25,
+        "expression": "findPaginated(page)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.vet.VetController.findPaginated(int)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.vet.VetController.findPaginated(int)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 49,
+        "column": 26,
+        "expression": "Math.max(paginated.getTotalPages(), 1)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.lang.Math.max(int, int)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 49,
+        "column": 35,
+        "expression": "paginated.getTotalPages()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalPages()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 50,
+        "column": 4,
+        "expression": "redirectAttributes.addAttribute(\"page\", 1)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.web.servlet.mvc.support.RedirectAttributes.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-webmvc-7.1.0.jar@0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 53,
+        "column": 10,
+        "expression": "addPaginationModel(page, paginated, model)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.vet.VetController.addPaginationModel(int, org.springframework.data.domain.Page<org.springframework.samples.petclinic.vet.Vet>, org.springframework.ui.Model)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.vet.VetController.addPaginationModel(int, org.springframework.data.domain.Page<org.springframework.samples.petclinic.vet.Vet>, org.springframework.ui.Model)"
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 57,
+        "column": 24,
+        "expression": "paginated.getContent()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Slice.getContent()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 58,
+        "column": 3,
+        "expression": "model.addAttribute(\"currentPage\", page)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 59,
+        "column": 3,
+        "expression": "model.addAttribute(\"totalPages\", paginated.getTotalPages())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 59,
+        "column": 36,
+        "expression": "paginated.getTotalPages()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalPages()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 60,
+        "column": 3,
+        "expression": "model.addAttribute(\"totalItems\", paginated.getTotalElements())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 60,
+        "column": 36,
+        "expression": "paginated.getTotalElements()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.Page.getTotalElements()",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 61,
+        "column": 3,
+        "expression": "model.addAttribute(\"listVets\", listVets)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.ui.Model.addAttribute(java.lang.String, java.lang.Object)",
+            "origin": "spring-context-7.1.0.jar@f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 68,
+        "column": 23,
+        "expression": "PageRequest.of(safePage - 1, pageSize)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "org.springframework.data.domain.PageRequest.of(int, int)",
+            "origin": "spring-data-commons-4.2.0.jar@18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 69,
+        "column": 10,
+        "expression": "vetRepository.findAll(pageable)",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.vet.VetRepository.findAll(org.springframework.data.domain.Pageable)",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.vet.VetRepository.findAll(org.springframework.data.domain.Pageable)"
+          },
+          {
+            "reason": "NO_IMPLEMENTATION_CANDIDATE",
+            "signature": "org.springframework.samples.petclinic.vet.VetRepository.findAll(org.springframework.data.domain.Pageable)",
+            "origin": null,
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 77,
+        "column": 3,
+        "expression": "vets.getVetList().addAll(this.vetRepository.findAll())",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "EXTERNAL_DECLARATION",
+            "signature": "java.util.List.addAll(java.util.Collection<? extends E>)",
+            "origin": "JDK",
+            "target": null
+          }
+        ]
+      },
+      {
+        "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "line": 77,
+        "column": 28,
+        "expression": "this.vetRepository.findAll()",
+        "before": [
+          {
+            "reason": "SYMBOL_NOT_FOUND",
+            "signature": null,
+            "origin": null,
+            "target": null
+          }
+        ],
+        "after": [
+          {
+            "reason": "JAVA_DECLARATION",
+            "signature": "org.springframework.samples.petclinic.vet.VetRepository.findAll()",
+            "origin": null,
+            "target": "org.springframework.samples.petclinic.vet.VetRepository.findAll()"
+          },
+          {
+            "reason": "NO_IMPLEMENTATION_CANDIDATE",
+            "signature": "org.springframework.samples.petclinic.vet.VetRepository.findAll()",
+            "origin": null,
+            "target": null
+          }
+        ]
+      }
+    ]
+  },
+  "demo": {
+    "before": {
+      "snapshotId": "75c78c032405ac2e201d15cea4b0fe83755c3dd55caf2ea70760b84e98dd5de3",
+      "nodes": 2,
+      "callSites": 1,
+      "callEdges": 1,
+      "reasons": {
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "dependencies": []
+    },
+    "after": {
+      "snapshotId": "2a495d402361cf56fca969a183a4ac6a0fcdbb0cb497164c7ddf9fe54fad91c6",
+      "nodes": 2,
+      "callSites": 1,
+      "callEdges": 1,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 1
+      },
+      "dependencies": [
+        {
+          "name": "fixture-library.jar",
+          "sha256": "ed5ffdff2812f2892cf1747ebcb616ea0d3e4f64df69e1c05d5c364544aa4739",
+          "sizeBytes": 759,
+          "classCount": 1,
+          "multiRelease": false
+        }
+      ]
+    }
+  }
+}

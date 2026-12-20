@@ -1,0 +1,18 @@
+{
+  "applicationVersion": "0.9.0",
+  "analyzerVersion": "0.6.0",
+  "generatedUtc": "2026-12-12T07:04:21.016Z",
+  "existingSnapshotsUnchanged": 8,
+  "checks": [
+    "file modified evidence",
+    "method changed/added",
+    "static entry impact candidate",
+    "base/target source evidence",
+    "reload restores compare params",
+    "same snapshot empty",
+    "late compare response",
+    "no reanalysis on compare",
+    "390px layout"
+  ],
+  "pageErrors": []
+}

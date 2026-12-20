@@ -1,0 +1,24 @@
+{
+  "applicationVersion": "0.7.0",
+  "analyzerVersion": "0.6.0",
+  "generatedUtc": "2026-12-09T03:39:27.672Z",
+  "existingSnapshotsUnchanged": 21,
+  "checks": [
+    "pagination",
+    "known metadata",
+    "deleted source",
+    "no reanalysis on open",
+    "reload",
+    "back/forward",
+    "search/callers/XML",
+    "late graph",
+    "late source failure",
+    "analysis navigation race",
+    "missing/invalid/corrupt bookmarks",
+    "empty URL",
+    "legacy unknown time",
+    "empty/error history recovery",
+    "390px layout"
+  ],
+  "pageErrors": []
+}

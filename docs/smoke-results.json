@@ -1,0 +1,75 @@
+[
+  {
+    "sample": "shop",
+    "snapshotId": "2bbff9075414a5c2b81153091d46974740666acb322714bd2f96ce7bcd0e8d49",
+    "symbolCount": 8,
+    "totalEdges": 4,
+    "calls": 3,
+    "resolved": 2,
+    "inferred": 1,
+    "ambiguous": 0,
+    "unresolved": 0,
+    "verifiedSourceRanges": 8,
+    "verifiedEntryTraces": 1,
+    "diagnostics": [
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  },
+  {
+    "sample": "spring-petclinic",
+    "snapshotId": "44ad3895b9f7b9946bbb1f9ab86954c707669921f6f11fc5bd3ba3af3d83a218",
+    "symbolCount": 111,
+    "totalEdges": 248,
+    "calls": 248,
+    "resolved": 74,
+    "inferred": 0,
+    "ambiguous": 0,
+    "unresolved": 174,
+    "verifiedSourceRanges": 111,
+    "verifiedEntryTraces": 17,
+    "diagnostics": [
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java:35",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:59",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:77",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:94",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:132",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:153",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java:45",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:89",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:94",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:100",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:107",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:144",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:202",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java:38",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/VisitController.java:51",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/VisitController.java:97",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java:58",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetController.java:45",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetController.java:56",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java:54",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java:33",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java:37",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java:32",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java:40",
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  },
+  {
+    "sample": "gs-rest-service/complete",
+    "snapshotId": "9e71ec6fb324184966095c757053564fb0c090ecc1454f308d8f5a5b6488175e",
+    "symbolCount": 4,
+    "totalEdges": 3,
+    "calls": 3,
+    "resolved": 0,
+    "inferred": 0,
+    "ambiguous": 0,
+    "unresolved": 3,
+    "verifiedSourceRanges": 4,
+    "verifiedEntryTraces": 1,
+    "diagnostics": [
+      "UNSUPPORTED_RECORD_OR_ENUM_METHODS src/main/java/com/example/restservice/Greeting.java",
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  }
+]

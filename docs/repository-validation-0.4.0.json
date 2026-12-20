@@ -1,0 +1,1653 @@
+{
+  "analyzerVersion": "0.4.0",
+  "generatedUtc": "2026-12-08T09:13:31.326Z",
+  "samples": {
+    "shop": {
+      "snapshotId": "4d0852bfba529ac01a863fc280ccf71a1a436606e5f5eae7bbdca508a4b2e8b4",
+      "nodes": 8,
+      "callEdges": 4,
+      "reasons": {
+        "JAVA_DECLARATION": 2,
+        "NO_IMPLEMENTATION_CANDIDATE": 1,
+        "SPRING_CANDIDATE": 1
+      },
+      "dataAccessSites": 0,
+      "kinds": {},
+      "operations": {},
+      "evidenceCount": 0,
+      "ranges": 8,
+      "traces": 1,
+      "repositories": [],
+      "dependencies": [],
+      "dataAccess": []
+    },
+    "resolution": {
+      "snapshotId": "bfa8f3c09ef3430d9e176285827fa6bccd8f4bc6694ae40e33d311afa682a435",
+      "nodes": 14,
+      "callEdges": 8,
+      "reasons": {
+        "JAVA_DECLARATION": 4,
+        "SPRING_CANDIDATE": 1,
+        "EXTERNAL_DECLARATION": 1,
+        "SYMBOL_NOT_FOUND": 1,
+        "AMBIGUOUS_OVERLOAD": 1
+      },
+      "dataAccessSites": 0,
+      "kinds": {},
+      "operations": {},
+      "evidenceCount": 0,
+      "ranges": 14,
+      "traces": 1,
+      "repositories": [],
+      "dependencies": [],
+      "dataAccess": []
+    },
+    "gs-rest-service/complete": {
+      "snapshotId": "aacdb8909bfb0607aa7b6d6d601798045cf666528bc7fb82e6978111f001c028",
+      "nodes": 4,
+      "callEdges": 3,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 2,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "dataAccessSites": 0,
+      "kinds": {},
+      "operations": {},
+      "evidenceCount": 0,
+      "ranges": 4,
+      "traces": 1,
+      "repositories": [],
+      "dependencies": [],
+      "dataAccess": []
+    },
+    "spring-petclinic": {
+      "snapshotId": "c5371cab527ef64308182451fa69216830555a31a74928abf0b307f4fd3a3a17",
+      "nodes": 111,
+      "callEdges": 258,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 164,
+        "JAVA_DECLARATION": 84,
+        "NO_IMPLEMENTATION_CANDIDATE": 10
+      },
+      "dataAccessSites": 15,
+      "kinds": {
+        "CRUD": 12,
+        "DERIVED_QUERY": 1,
+        "DECLARED_QUERY": 2
+      },
+      "operations": {
+        "READ": 8,
+        "WRITE": 5,
+        "UNKNOWN": 2
+      },
+      "evidenceCount": 13,
+      "ranges": 111,
+      "traces": 17,
+      "repositories": [
+        {
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "status": "BOUND",
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": []
+        },
+        {
+          "repositoryType": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.PetType",
+          "idType": "java.lang.Integer",
+          "status": "BOUND",
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 30,
+              "endLine": 39
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.PetType",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+              "startLine": 26,
+              "endLine": 30
+            }
+          ],
+          "diagnostics": []
+        },
+        {
+          "repositoryType": "org.springframework.samples.petclinic.vet.VetRepository",
+          "entityType": "org.springframework.samples.petclinic.vet.Vet",
+          "idType": "java.lang.Integer",
+          "status": "BOUND",
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.vet.VetRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+              "startLine": 38,
+              "endLine": 58
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.vet.Vet",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+              "startLine": 43,
+              "endLine": 74
+            }
+          ],
+          "diagnostics": []
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "antlr4-runtime-4.13.2.jar",
+          "sha256": "dd3e8a13a2d669bf84fb8d834de35ce4875f27157698d206241ec8488aadcaf7",
+          "sizeBytes": 326307,
+          "classCount": 215,
+          "multiRelease": false
+        },
+        {
+          "name": "attoparser-2.0.10.RELEASE.jar",
+          "sha256": "8e85ebd7cd6a3e894c8745fe30779943c1d0a6214201f9a053238fc82e9893fa",
+          "sizeBytes": 259536,
+          "classCount": 147,
+          "multiRelease": false
+        },
+        {
+          "name": "cache-api-1.1.1.jar",
+          "sha256": "9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+          "sizeBytes": 51281,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "commons-logging-1.4.0.jar",
+          "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc",
+          "sizeBytes": 75828,
+          "classCount": 26,
+          "multiRelease": true
+        },
+        {
+          "name": "jakarta.activation-api-2.1.4.jar",
+          "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004",
+          "sizeBytes": 67380,
+          "classCount": 45,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.annotation-api-3.0.0.jar",
+          "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2",
+          "sizeBytes": 26378,
+          "classCount": 16,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.persistence-api-3.2.0.jar",
+          "sha256": "be8a26b0e75c84c1b7600f759256fbc68d60333d89ec0ce3f784fc3ffa09aa8c",
+          "sizeBytes": 195939,
+          "classCount": 226,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.validation-api-3.1.1.jar",
+          "sha256": "63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab",
+          "sizeBytes": 106136,
+          "classCount": 143,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.xml.bind-api-4.0.5.jar",
+          "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216",
+          "sizeBytes": 131219,
+          "classCount": 108,
+          "multiRelease": false
+        },
+        {
+          "name": "javassist-3.33.0-GA.jar",
+          "sha256": "1620478adc5f4d2eccd356e59513c270f1508bed53ce75deffb3107b7b43db2c",
+          "sizeBytes": 772302,
+          "classCount": 407,
+          "multiRelease": false
+        },
+        {
+          "name": "jspecify-1.0.1.jar",
+          "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+          "sizeBytes": 3064,
+          "classCount": 4,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-commons-1.18.0.jar",
+          "sha256": "5cdeac0b935d3d669f5f10c7e5eca4150dc20c4f31681efb9052d2a384b2f8b0",
+          "sizeBytes": 51335,
+          "classCount": 32,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-observation-1.18.0.jar",
+          "sha256": "b79fc1c35c67623ec4c40c5a6b50409c2c8085bc8d3b82267be09b96b9ccec77",
+          "sizeBytes": 83848,
+          "classCount": 61,
+          "multiRelease": false
+        },
+        {
+          "name": "ognl-3.4.17.jar",
+          "sha256": "9929910f6352a6bbc188e945ca88342964b55a1b956296bf65df55565b45f0e8",
+          "sizeBytes": 298374,
+          "classCount": 173,
+          "multiRelease": false
+        },
+        {
+          "name": "slf4j-api-2.0.20.jar",
+          "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
+          "sizeBytes": 70255,
+          "classCount": 55,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-aop-7.1.0.jar",
+          "sha256": "30832db7b40fe67a264b8a07734c731826d39c5cf7f3094371031ef2cd57932d",
+          "sizeBytes": 429580,
+          "classCount": 275,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-beans-7.1.0.jar",
+          "sha256": "1bca5ec9840bd3d1d3b528170161c2eb263cb2614fdf07be433a023d826d4e8a",
+          "sizeBytes": 951681,
+          "classCount": 475,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-4.2.0.jar",
+          "sha256": "8c74737b2d6cc9fd3f7c8d0f7677fdef8e7b18ba484de571f867720e09f30661",
+          "sizeBytes": 1395854,
+          "classCount": 796,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-autoconfigure-4.2.0.jar",
+          "sha256": "08457337540344ea3878ed3d20d9a576f8392b4850b3147ca42e13d10f59d488",
+          "sizeBytes": 374044,
+          "classCount": 239,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-cache-4.2.0.jar",
+          "sha256": "d644a275175f34820b5e6891ae1d7ddf5d278783bed450a818b27de6c8475733",
+          "sizeBytes": 83593,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-7.1.0.jar",
+          "sha256": "f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+          "sizeBytes": 1409159,
+          "classCount": 828,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-support-7.1.0.jar",
+          "sha256": "e43a8d9c978adecb48be00f4ef334208cd852671fc5629eb46a3ce582d34ebb8",
+          "sizeBytes": 177783,
+          "classCount": 96,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-core-7.1.0.jar",
+          "sha256": "f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+          "sizeBytes": 2076285,
+          "classCount": 1188,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-data-commons-4.2.0.jar",
+          "sha256": "18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+          "sizeBytes": 1779174,
+          "classCount": 1039,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-data-jpa-4.2.0.jar",
+          "sha256": "4ba12dc4beda526115fd1202d3706748dc837fc8c58863eedaf48767f3c58457",
+          "sizeBytes": 2213799,
+          "classCount": 1070,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-expression-7.1.0.jar",
+          "sha256": "8f17a06baf7087911469dbcccc723ba4744cf4e5a0af0dc55af5dcb713a9d20e",
+          "sizeBytes": 332838,
+          "classCount": 153,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-jdbc-7.1.0.jar",
+          "sha256": "9d2929524c910394e4a1f66c16dd447f9a601eba2a534e5d0b94314e5568305d",
+          "sizeBytes": 491425,
+          "classCount": 292,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-orm-7.1.0.jar",
+          "sha256": "384674afd01296ec0f113cbac8e5866eda6e545417de2a9ca8403ae65efa2c67",
+          "sizeBytes": 232342,
+          "classCount": 92,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-tx-7.1.0.jar",
+          "sha256": "3a0ad69661225aa20f0d824b23da86a281e6ae42d26ff79c304db3c4c211cf13",
+          "sizeBytes": 293071,
+          "classCount": 197,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-web-7.1.0.jar",
+          "sha256": "ef4359e641b60aeeb5d3d2cdb0de7d0bad1f37a5f2e47c51b908539475d5f833",
+          "sizeBytes": 2304989,
+          "classCount": 1309,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-webmvc-7.1.0.jar",
+          "sha256": "0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+          "sizeBytes": 1102205,
+          "classCount": 517,
+          "multiRelease": false
+        },
+        {
+          "name": "thymeleaf-3.1.7.RELEASE.jar",
+          "sha256": "3b10820d4b81f227c26a77426b376197fe2d2572dbae8007a7c48227a3cb5c02",
+          "sizeBytes": 964460,
+          "classCount": 583,
+          "multiRelease": false
+        },
+        {
+          "name": "unbescape-1.1.8.RELEASE.jar",
+          "sha256": "b02195dca9c3b83dcc74234f25ed7eedceacf8f75904f984bc54fc4bb0e926d0",
+          "sizeBytes": 178926,
+          "classCount": 69,
+          "multiRelease": false
+        }
+      ],
+      "dataAccess": [
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "line": 67,
+          "column": 7,
+          "expression": "this.owners.findById(ownerId)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 60,
+              "endLine": 60
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "line": 84,
+          "column": 3,
+          "expression": "this.owners.save(owner)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "WRITE",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "line": 145,
+          "column": 10,
+          "expression": "owners.findByLastNameStartingWith(lastname, pageable)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(java.lang.String, org.springframework.data.domain.Pageable)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "DERIVED_QUERY",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据方法名与实体属性推断的查询候选；多个条件以 AND 连接，未确认查询查找策略或自定义实现。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [
+            {
+              "property": "lastName",
+              "operator": "StartingWith",
+              "parameterIndex": 0,
+              "ignoreCase": false
+            }
+          ],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findByLastNameStartingWith(java.lang.String, org.springframework.data.domain.Pageable)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 45,
+              "endLine": 45
+            },
+            {
+              "kind": "PROPERTY",
+              "label": "lastName",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+              "startLine": 36,
+              "endLine": 39
+            }
+          ],
+          "diagnostics": [
+            "QUERY_LOOKUP_STRATEGY_NOT_EVALUATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "line": 168,
+          "column": 3,
+          "expression": "this.owners.save(owner)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "WRITE",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "line": 181,
+          "column": 35,
+          "expression": "this.owners.findById(ownerId)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 60,
+              "endLine": 60
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "line": 64,
+          "column": 10,
+          "expression": "this.types.findPetTypes()",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java::org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes()",
+          "repositoryType": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.PetType",
+          "idType": "java.lang.Integer",
+          "kind": "DECLARED_QUERY",
+          "operation": "UNKNOWN",
+          "status": "DECLARED",
+          "summary": "源码注解中的查询原文；不解析 SQL、不确认涉及的表或实际运行结果。",
+          "queryLanguage": "JPQL",
+          "queryText": "SELECT ptype FROM PetType ptype ORDER BY ptype.name",
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 30,
+              "endLine": 39
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.PetType",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+              "startLine": 26,
+              "endLine": 30
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes()",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 36,
+              "endLine": 37
+            },
+            {
+              "kind": "QUERY",
+              "label": "Query",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 36,
+              "endLine": 36
+            }
+          ],
+          "diagnostics": [
+            "QUERY_TEXT_NOT_VALIDATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "line": 69,
+          "column": 35,
+          "expression": "this.owners.findById(ownerId)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 60,
+              "endLine": 60
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "line": 83,
+          "column": 35,
+          "expression": "this.owners.findById(ownerId)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 60,
+              "endLine": 60
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "line": 126,
+          "column": 4,
+          "expression": "this.owners.saveAndFlush(owner)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "WRITE",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "line": 199,
+          "column": 3,
+          "expression": "this.owners.saveAndFlush(owner)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "WRITE",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+          "line": 53,
+          "column": 38,
+          "expression": "this.types.findPetTypes()",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java::org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes()",
+          "repositoryType": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.PetType",
+          "idType": "java.lang.Integer",
+          "kind": "DECLARED_QUERY",
+          "operation": "UNKNOWN",
+          "status": "DECLARED",
+          "summary": "源码注解中的查询原文；不解析 SQL、不确认涉及的表或实际运行结果。",
+          "queryLanguage": "JPQL",
+          "queryText": "SELECT ptype FROM PetType ptype ORDER BY ptype.name",
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.PetTypeRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 30,
+              "endLine": 39
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.PetType",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+              "startLine": 26,
+              "endLine": 30
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.PetTypeRepository.findPetTypes()",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 36,
+              "endLine": 37
+            },
+            {
+              "kind": "QUERY",
+              "label": "Query",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+              "startLine": 36,
+              "endLine": 36
+            }
+          ],
+          "diagnostics": [
+            "QUERY_TEXT_NOT_VALIDATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "line": 66,
+          "column": 35,
+          "expression": "owners.findById(ownerId)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository.findById(java.lang.Integer)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 60,
+              "endLine": 60
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "line": 109,
+          "column": 3,
+          "expression": "this.owners.save(owner)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "org.springframework.samples.petclinic.owner.OwnerRepository",
+          "entityType": "org.springframework.samples.petclinic.owner.Owner",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "WRITE",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.owner.OwnerRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+              "startLine": 36,
+              "endLine": 62
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.owner.Owner",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+              "startLine": 48,
+              "endLine": 188
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "line": 69,
+          "column": 10,
+          "expression": "vetRepository.findAll(pageable)",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java::org.springframework.samples.petclinic.vet.VetRepository.findAll(org.springframework.data.domain.Pageable)",
+          "repositoryType": "org.springframework.samples.petclinic.vet.VetRepository",
+          "entityType": "org.springframework.samples.petclinic.vet.Vet",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.vet.VetRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+              "startLine": 38,
+              "endLine": 58
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.vet.Vet",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+              "startLine": 43,
+              "endLine": 74
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.vet.VetRepository.findAll(org.springframework.data.domain.Pageable)",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+              "startLine": 54,
+              "endLine": 56
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "line": 77,
+          "column": 28,
+          "expression": "this.vetRepository.findAll()",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java::org.springframework.samples.petclinic.vet.VetRepository.findAll()",
+          "repositoryType": "org.springframework.samples.petclinic.vet.VetRepository",
+          "entityType": "org.springframework.samples.petclinic.vet.Vet",
+          "idType": "java.lang.Integer",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "org.springframework.samples.petclinic.vet.VetRepository",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+              "startLine": 38,
+              "endLine": 58
+            },
+            {
+              "kind": "ENTITY",
+              "label": "org.springframework.samples.petclinic.vet.Vet",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+              "startLine": 43,
+              "endLine": 74
+            },
+            {
+              "kind": "METHOD",
+              "label": "org.springframework.samples.petclinic.vet.VetRepository.findAll()",
+              "filePath": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+              "startLine": 44,
+              "endLine": 46
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        }
+      ]
+    },
+    "repository-demo": {
+      "snapshotId": "c11f41976191637bf97835ea75402cdd1257ce059a833cee23d26cec5bad986d",
+      "nodes": 10,
+      "callEdges": 9,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 1,
+        "JAVA_DECLARATION": 4,
+        "NO_IMPLEMENTATION_CANDIDATE": 4
+      },
+      "dataAccessSites": 5,
+      "kinds": {
+        "CRUD": 1,
+        "DECLARED_QUERY": 2,
+        "UNSUPPORTED": 1,
+        "DERIVED_QUERY": 1
+      },
+      "operations": {
+        "READ": 2,
+        "UNKNOWN": 2,
+        "WRITE": 1
+      },
+      "evidenceCount": 12,
+      "ranges": 10,
+      "traces": 1,
+      "repositories": [
+        {
+          "repositoryType": "demo.BaseRepository",
+          "entityType": null,
+          "idType": null,
+          "status": "UNSUPPORTED",
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<T>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            }
+          ],
+          "diagnostics": [
+            "REPOSITORY_TYPE_UNBOUND: 泛型未确定、原始类型或存在冲突。"
+          ]
+        },
+        {
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "status": "BOUND",
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            }
+          ],
+          "diagnostics": []
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "antlr4-runtime-4.13.2.jar",
+          "sha256": "dd3e8a13a2d669bf84fb8d834de35ce4875f27157698d206241ec8488aadcaf7",
+          "sizeBytes": 326307,
+          "classCount": 215,
+          "multiRelease": false
+        },
+        {
+          "name": "attoparser-2.0.10.RELEASE.jar",
+          "sha256": "8e85ebd7cd6a3e894c8745fe30779943c1d0a6214201f9a053238fc82e9893fa",
+          "sizeBytes": 259536,
+          "classCount": 147,
+          "multiRelease": false
+        },
+        {
+          "name": "cache-api-1.1.1.jar",
+          "sha256": "9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+          "sizeBytes": 51281,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "commons-logging-1.4.0.jar",
+          "sha256": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc",
+          "sizeBytes": 75828,
+          "classCount": 26,
+          "multiRelease": true
+        },
+        {
+          "name": "jakarta.activation-api-2.1.4.jar",
+          "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004",
+          "sizeBytes": 67380,
+          "classCount": 45,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.annotation-api-3.0.0.jar",
+          "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2",
+          "sizeBytes": 26378,
+          "classCount": 16,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.persistence-api-3.2.0.jar",
+          "sha256": "be8a26b0e75c84c1b7600f759256fbc68d60333d89ec0ce3f784fc3ffa09aa8c",
+          "sizeBytes": 195939,
+          "classCount": 226,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.validation-api-3.1.1.jar",
+          "sha256": "63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab",
+          "sizeBytes": 106136,
+          "classCount": 143,
+          "multiRelease": false
+        },
+        {
+          "name": "jakarta.xml.bind-api-4.0.5.jar",
+          "sha256": "5e489b6c874c4119e003ff1403db523ee3a8959ec499f3de29e77245efccf216",
+          "sizeBytes": 131219,
+          "classCount": 108,
+          "multiRelease": false
+        },
+        {
+          "name": "javassist-3.33.0-GA.jar",
+          "sha256": "1620478adc5f4d2eccd356e59513c270f1508bed53ce75deffb3107b7b43db2c",
+          "sizeBytes": 772302,
+          "classCount": 407,
+          "multiRelease": false
+        },
+        {
+          "name": "jspecify-1.0.1.jar",
+          "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+          "sizeBytes": 3064,
+          "classCount": 4,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-commons-1.18.0.jar",
+          "sha256": "5cdeac0b935d3d669f5f10c7e5eca4150dc20c4f31681efb9052d2a384b2f8b0",
+          "sizeBytes": 51335,
+          "classCount": 32,
+          "multiRelease": false
+        },
+        {
+          "name": "micrometer-observation-1.18.0.jar",
+          "sha256": "b79fc1c35c67623ec4c40c5a6b50409c2c8085bc8d3b82267be09b96b9ccec77",
+          "sizeBytes": 83848,
+          "classCount": 61,
+          "multiRelease": false
+        },
+        {
+          "name": "ognl-3.4.17.jar",
+          "sha256": "9929910f6352a6bbc188e945ca88342964b55a1b956296bf65df55565b45f0e8",
+          "sizeBytes": 298374,
+          "classCount": 173,
+          "multiRelease": false
+        },
+        {
+          "name": "slf4j-api-2.0.20.jar",
+          "sha256": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439",
+          "sizeBytes": 70255,
+          "classCount": 55,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-aop-7.1.0.jar",
+          "sha256": "30832db7b40fe67a264b8a07734c731826d39c5cf7f3094371031ef2cd57932d",
+          "sizeBytes": 429580,
+          "classCount": 275,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-beans-7.1.0.jar",
+          "sha256": "1bca5ec9840bd3d1d3b528170161c2eb263cb2614fdf07be433a023d826d4e8a",
+          "sizeBytes": 951681,
+          "classCount": 475,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-4.2.0.jar",
+          "sha256": "8c74737b2d6cc9fd3f7c8d0f7677fdef8e7b18ba484de571f867720e09f30661",
+          "sizeBytes": 1395854,
+          "classCount": 796,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-autoconfigure-4.2.0.jar",
+          "sha256": "08457337540344ea3878ed3d20d9a576f8392b4850b3147ca42e13d10f59d488",
+          "sizeBytes": 374044,
+          "classCount": 239,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-boot-cache-4.2.0.jar",
+          "sha256": "d644a275175f34820b5e6891ae1d7ddf5d278783bed450a818b27de6c8475733",
+          "sizeBytes": 83593,
+          "classCount": 62,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-7.1.0.jar",
+          "sha256": "f55ed294901b43de40a74742dd3c900241540bbcd729c561c3679f76735ddc33",
+          "sizeBytes": 1409159,
+          "classCount": 828,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-context-support-7.1.0.jar",
+          "sha256": "e43a8d9c978adecb48be00f4ef334208cd852671fc5629eb46a3ce582d34ebb8",
+          "sizeBytes": 177783,
+          "classCount": 96,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-core-7.1.0.jar",
+          "sha256": "f4781a7ef0eba4aa520a35d877bef72db7aa64cc7c9fe692d3bb4d1898aa778a",
+          "sizeBytes": 2076285,
+          "classCount": 1188,
+          "multiRelease": true
+        },
+        {
+          "name": "spring-data-commons-4.2.0.jar",
+          "sha256": "18e269370542d133f084269d4f28f9395703e02f4fcc19276418172982d3ce19",
+          "sizeBytes": 1779174,
+          "classCount": 1039,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-data-jpa-4.2.0.jar",
+          "sha256": "4ba12dc4beda526115fd1202d3706748dc837fc8c58863eedaf48767f3c58457",
+          "sizeBytes": 2213799,
+          "classCount": 1070,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-expression-7.1.0.jar",
+          "sha256": "8f17a06baf7087911469dbcccc723ba4744cf4e5a0af0dc55af5dcb713a9d20e",
+          "sizeBytes": 332838,
+          "classCount": 153,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-jdbc-7.1.0.jar",
+          "sha256": "9d2929524c910394e4a1f66c16dd447f9a601eba2a534e5d0b94314e5568305d",
+          "sizeBytes": 491425,
+          "classCount": 292,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-orm-7.1.0.jar",
+          "sha256": "384674afd01296ec0f113cbac8e5866eda6e545417de2a9ca8403ae65efa2c67",
+          "sizeBytes": 232342,
+          "classCount": 92,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-tx-7.1.0.jar",
+          "sha256": "3a0ad69661225aa20f0d824b23da86a281e6ae42d26ff79c304db3c4c211cf13",
+          "sizeBytes": 293071,
+          "classCount": 197,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-web-7.1.0.jar",
+          "sha256": "ef4359e641b60aeeb5d3d2cdb0de7d0bad1f37a5f2e47c51b908539475d5f833",
+          "sizeBytes": 2304989,
+          "classCount": 1309,
+          "multiRelease": false
+        },
+        {
+          "name": "spring-webmvc-7.1.0.jar",
+          "sha256": "0bff1971b95adae9a26d8f292a717912a4f9a3e0b077349f9aae7b23449255ee",
+          "sizeBytes": 1102205,
+          "classCount": 517,
+          "multiRelease": false
+        },
+        {
+          "name": "thymeleaf-3.1.7.RELEASE.jar",
+          "sha256": "3b10820d4b81f227c26a77426b376197fe2d2572dbae8007a7c48227a3cb5c02",
+          "sizeBytes": 964460,
+          "classCount": 583,
+          "multiRelease": false
+        },
+        {
+          "name": "unbescape-1.1.8.RELEASE.jar",
+          "sha256": "b02195dca9c3b83dcc74234f25ed7eedceacf8f75904f984bc54fc4bb0e926d0",
+          "sizeBytes": 178926,
+          "classCount": 69,
+          "multiRelease": false
+        }
+      ],
+      "dataAccess": [
+        {
+          "filePath": "Example.java",
+          "line": 44,
+          "column": 9,
+          "expression": "customers.findById(1L)",
+          "reasonCode": "EXTERNAL_DECLARATION",
+          "target": null,
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "kind": "CRUD",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据 Repository 标准签名标注操作类别；未确认代理实现或运行时 SQL。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            }
+          ],
+          "diagnostics": [
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 45,
+          "column": 9,
+          "expression": "customers.named(\"Ann\")",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CustomerRepository.named(java.lang.String)",
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "kind": "DECLARED_QUERY",
+          "operation": "UNKNOWN",
+          "status": "DECLARED",
+          "summary": "源码注解中的查询原文；不解析 SQL、不确认涉及的表或实际运行结果。",
+          "queryLanguage": "JPQL",
+          "queryText": "select c from Customer c where c.name = ?1",
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            },
+            {
+              "kind": "METHOD",
+              "label": "demo.CustomerRepository.named(java.lang.String)",
+              "filePath": "Example.java",
+              "startLine": 25,
+              "endLine": 26
+            },
+            {
+              "kind": "QUERY",
+              "label": "Query",
+              "filePath": "Example.java",
+              "startLine": 25,
+              "endLine": 25
+            }
+          ],
+          "diagnostics": [
+            "QUERY_TEXT_NOT_VALIDATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 46,
+          "column": 9,
+          "expression": "customers.erase(\"Ann\")",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CustomerRepository.erase(java.lang.String)",
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "kind": "DECLARED_QUERY",
+          "operation": "WRITE",
+          "status": "DECLARED",
+          "summary": "源码注解中的查询原文；不解析 SQL、不确认涉及的表或实际运行结果。",
+          "queryLanguage": "SQL",
+          "queryText": "delete from customer where name = ?1",
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            },
+            {
+              "kind": "METHOD",
+              "label": "demo.CustomerRepository.erase(java.lang.String)",
+              "filePath": "Example.java",
+              "startLine": 28,
+              "endLine": 30
+            },
+            {
+              "kind": "QUERY",
+              "label": "Query",
+              "filePath": "Example.java",
+              "startLine": 29,
+              "endLine": 29
+            }
+          ],
+          "diagnostics": [
+            "QUERY_TEXT_NOT_VALIDATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 47,
+          "column": 9,
+          "expression": "customers.findByAddress_City(\"Shanghai\")",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CustomerRepository.findByAddress_City(java.lang.String)",
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "kind": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "status": "UNSUPPORTED",
+          "summary": "当前不解释嵌套属性、Or、排序或全局忽略大小写。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            },
+            {
+              "kind": "METHOD",
+              "label": "demo.CustomerRepository.findByAddress_City(java.lang.String)",
+              "filePath": "Example.java",
+              "startLine": 32,
+              "endLine": 32
+            }
+          ],
+          "diagnostics": [
+            "UNSUPPORTED_QUERY_GRAMMAR"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 48,
+          "column": 16,
+          "expression": "customers.findByNameStartingWithAndActiveTrue(\"A\")",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CustomerRepository.findByNameStartingWithAndActiveTrue(java.lang.String)",
+          "repositoryType": "demo.CustomerRepository",
+          "entityType": "demo.Customer",
+          "idType": "java.lang.Long",
+          "kind": "DERIVED_QUERY",
+          "operation": "READ",
+          "status": "INFERRED",
+          "summary": "根据方法名与实体属性推断的查询候选；多个条件以 AND 连接，未确认查询查找策略或自定义实现。",
+          "queryLanguage": null,
+          "queryText": null,
+          "conditions": [
+            {
+              "property": "name",
+              "operator": "StartingWith",
+              "parameterIndex": 0,
+              "ignoreCase": false
+            },
+            {
+              "property": "active",
+              "operator": "True",
+              "parameterIndex": -1,
+              "ignoreCase": false
+            }
+          ],
+          "evidence": [
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.CustomerRepository",
+              "filePath": "Example.java",
+              "startLine": 22,
+              "endLine": 33
+            },
+            {
+              "kind": "REPOSITORY",
+              "label": "demo.BaseRepository<demo.Customer>",
+              "filePath": "Example.java",
+              "startLine": 20,
+              "endLine": 20
+            },
+            {
+              "kind": "ENTITY",
+              "label": "demo.Customer",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 18
+            },
+            {
+              "kind": "METHOD",
+              "label": "demo.CustomerRepository.findByNameStartingWithAndActiveTrue(java.lang.String)",
+              "filePath": "Example.java",
+              "startLine": 23,
+              "endLine": 23
+            },
+            {
+              "kind": "PROPERTY",
+              "label": "name",
+              "filePath": "Example.java",
+              "startLine": 12,
+              "endLine": 12
+            },
+            {
+              "kind": "PROPERTY",
+              "label": "active",
+              "filePath": "Example.java",
+              "startLine": 17,
+              "endLine": 17
+            }
+          ],
+          "diagnostics": [
+            "QUERY_LOOKUP_STRATEGY_NOT_EVALUATED",
+            "RUNTIME_IMPLEMENTATION_NOT_EVALUATED"
+          ]
+        }
+      ]
+    }
+  },
+  "petclinicCallCountsUnchanged": true
+}

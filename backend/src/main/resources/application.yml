@@ -1,0 +1,13 @@
+codeatlas:
+  allowed-roots:
+    - ../samples
+  allowed-dependency-roots:
+    - ../dependencies
+  data-dir: ./data
+  max-files: 2000
+  max-file-bytes: 1048576
+server:
+  address: 127.0.0.1
+  port: 8087
+  error:
+    include-message: always

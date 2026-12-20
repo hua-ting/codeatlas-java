@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mapper namespace="demo.StockMapper">
+  <update id="decrease">
+    UPDATE stock SET quantity = quantity - #{quantity}
+    WHERE sku = #{sku} AND quantity &gt;= #{quantity}
+  </update>
+</mapper>

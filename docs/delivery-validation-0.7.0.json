@@ -1,0 +1,10 @@
+{
+  "checkedUtc": "2026-12-09T03:41:37.1271121Z",
+  "port": 8087,
+  "oldSnapshotsUnchanged": 14,
+  "jarSha256": "4928AE93E85989E4C3F5A29EFA5FE4C1F8F4FE5899345EB54929D6A131B72D44",
+  "applicationVersion": "0.7.0",
+  "staticFilesMatchSource": true,
+  "browserOpenAndReload": true,
+  "pageErrors": []
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "sample": "shop",
+    "snapshotId": "b35ee258df66f7628d3e77443b368fa6a74774f8236592d78e82792a99eec6a5",
+    "symbolCount": 8,
+    "totalEdges": 5,
+    "calls": 4,
+    "callSites": 2,
+    "reasonCounts": {
+      "JAVA_DECLARATION": 2,
+      "NO_IMPLEMENTATION_CANDIDATE": 1,
+      "SPRING_CANDIDATE": 1
+    },
+    "resolved": 2,
+    "inferred": 1,
+    "ambiguous": 0,
+    "unresolved": 1,
+    "verifiedSourceRanges": 8,
+    "verifiedEntryTraces": 1,
+    "verifiedCallEvidence": 4,
+    "diagnostics": [
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, method references, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  },
+  {
+    "sample": "resolution",
+    "snapshotId": "efceea364c0760151cbea928de9e6c80c3661905caaaab8607ac5d1c4a5c4c1a",
+    "symbolCount": 14,
+    "totalEdges": 10,
+    "calls": 8,
+    "callSites": 7,
+    "reasonCounts": {
+      "AMBIGUOUS_OVERLOAD": 1,
+      "EXTERNAL_DECLARATION": 1,
+      "JAVA_DECLARATION": 4,
+      "SPRING_CANDIDATE": 1,
+      "SYMBOL_NOT_FOUND": 1
+    },
+    "resolved": 4,
+    "inferred": 1,
+    "ambiguous": 1,
+    "unresolved": 2,
+    "verifiedSourceRanges": 14,
+    "verifiedEntryTraces": 1,
+    "verifiedCallEvidence": 8,
+    "diagnostics": [
+      "UNRESOLVED_SIGNATURE src/main/java/demo/ResolutionCases.java:24",
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, method references, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  },
+  {
+    "sample": "spring-petclinic",
+    "snapshotId": "39f722197750d72902eaf6b42381f0250dfe306267dbd8ede0bb13a384f48731",
+    "symbolCount": 111,
+    "totalEdges": 255,
+    "calls": 255,
+    "callSites": 248,
+    "reasonCounts": {
+      "EXTERNAL_DECLARATION": 39,
+      "JAVA_DECLARATION": 74,
+      "NO_IMPLEMENTATION_CANDIDATE": 7,
+      "SYMBOL_NOT_FOUND": 135
+    },
+    "resolved": 74,
+    "inferred": 0,
+    "ambiguous": 0,
+    "unresolved": 181,
+    "verifiedSourceRanges": 111,
+    "verifiedEntryTraces": 17,
+    "verifiedCallEvidence": 255,
+    "diagnostics": [
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java:35",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:59",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:77",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:94",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:132",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java:153",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java:45",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:89",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:94",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:100",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:107",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:144",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetController.java:202",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java:38",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/VisitController.java:51",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/owner/VisitController.java:97",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java:58",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetController.java:45",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetController.java:56",
+      "UNRESOLVED_SIGNATURE src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java:54",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java:33",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java:37",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java:32",
+      "UNRESOLVED_INTERFACE src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java:40",
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, method references, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  },
+  {
+    "sample": "gs-rest-service/complete",
+    "snapshotId": "62e718274c5cbdc10fffd0a69efb6f8cd4e3472f3e9ce7d9838901dc3df750b8",
+    "symbolCount": 4,
+    "totalEdges": 3,
+    "calls": 3,
+    "callSites": 3,
+    "reasonCounts": {
+      "EXTERNAL_DECLARATION": 2,
+      "SYMBOL_NOT_FOUND": 1
+    },
+    "resolved": 0,
+    "inferred": 0,
+    "ambiguous": 0,
+    "unresolved": 3,
+    "verifiedSourceRanges": 4,
+    "verifiedEntryTraces": 1,
+    "verifiedCallEvidence": 3,
+    "diagnostics": [
+      "UNSUPPORTED_RECORD_OR_ENUM_METHODS src/main/java/com/example/restservice/Greeting.java",
+      "Scope: UTF-8 Java 21; no build execution or dependency download. Records, enums, constructors, method references, reflection, AOP, inherited bean resolution, @Bean factories and active profiles are not fully modeled."
+    ]
+  }
+]

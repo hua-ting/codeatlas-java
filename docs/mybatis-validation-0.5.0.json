@@ -1,0 +1,1714 @@
+{
+  "analyzerVersion": "0.5.0",
+  "generatedUtc": "2026-12-08T09:45:31.836Z",
+  "samples": {
+    "shop": {
+      "snapshotId": "56868e4853c9da69720db9d291559c9d2ec77c3e436ec5811bd29f72551c6c33",
+      "nodes": 8,
+      "callEdges": 4,
+      "reasons": {
+        "JAVA_DECLARATION": 2,
+        "NO_IMPLEMENTATION_CANDIDATE": 1,
+        "SPRING_CANDIDATE": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 1,
+      "statuses": {
+        "DECLARED": 1
+      },
+      "evidenceReferences": 3,
+      "traces": 1,
+      "diagnostics": [],
+      "mapperCalls": [
+        {
+          "filePath": "src/main/java/demo/DefaultOrderService.java",
+          "line": 13,
+          "expression": "stockMapper.decrease(sku, quantity)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/demo/StockMapper.java::demo.StockMapper.decrease(long, int)",
+          "mapperType": "demo.StockMapper",
+          "statementId": "demo.StockMapper.decrease",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "sqlText": "UPDATE stock SET quantity = quantity - #{quantity}\n    WHERE sku = #{sku} AND quantity >= #{quantity}",
+          "xmlText": "<update id=\"decrease\">\n    UPDATE stock SET quantity = quantity - #{quantity}\n    WHERE sku = #{sku} AND quantity &gt;= #{quantity}\n  </update>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.StockMapper",
+              "filePath": "src/main/java/demo/StockMapper.java",
+              "startLine": 5,
+              "endLine": 8
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.StockMapper.decrease",
+              "filePath": "src/main/resources/StockMapper.xml",
+              "startLine": 3,
+              "endLine": 6
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "decrease(long, int)",
+              "filePath": "src/main/java/demo/StockMapper.java",
+              "startLine": 7,
+              "endLine": 7
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        }
+      ]
+    },
+    "resolution": {
+      "snapshotId": "2f072e17a5179f9674aabf21722fb1af03ca5408adc50228ce164d0f7806299f",
+      "nodes": 14,
+      "callEdges": 8,
+      "reasons": {
+        "AMBIGUOUS_OVERLOAD": 1,
+        "EXTERNAL_DECLARATION": 1,
+        "JAVA_DECLARATION": 4,
+        "SPRING_CANDIDATE": 1,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 0,
+      "statuses": {},
+      "evidenceReferences": 0,
+      "traces": 1,
+      "diagnostics": [],
+      "mapperCalls": []
+    },
+    "gs-rest-service/complete": {
+      "snapshotId": "e85e0765404eb927024a20bb36ef2614d5eeda1d8d752256036eb87f76a1a4a6",
+      "nodes": 4,
+      "callEdges": 3,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 2,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 0,
+      "statuses": {},
+      "evidenceReferences": 0,
+      "traces": 1,
+      "diagnostics": [],
+      "mapperCalls": []
+    },
+    "spring-petclinic": {
+      "snapshotId": "61cd446b03bf69759721afdf9518eae73570b23d104ddf6c41a65141aa4381c1",
+      "nodes": 111,
+      "callEdges": 258,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 164,
+        "JAVA_DECLARATION": 84,
+        "NO_IMPLEMENTATION_CANDIDATE": 10
+      },
+      "repositoryDataAccess": 15,
+      "mapperSites": 0,
+      "statuses": {},
+      "evidenceReferences": 13,
+      "traces": 17,
+      "diagnostics": [],
+      "mapperCalls": []
+    },
+    "repository-demo": {
+      "snapshotId": "f1b462b1db40ea4a9c167f59e497bb0b463852a7c2a8e37a516b301c6a9d6b55",
+      "nodes": 10,
+      "callEdges": 9,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 1,
+        "JAVA_DECLARATION": 4,
+        "NO_IMPLEMENTATION_CANDIDATE": 4
+      },
+      "repositoryDataAccess": 5,
+      "mapperSites": 0,
+      "statuses": {},
+      "evidenceReferences": 11,
+      "traces": 1,
+      "diagnostics": [],
+      "mapperCalls": []
+    },
+    "mybatis-demo": {
+      "snapshotId": "ef0ba77c6dd9124e73f6edba6315eb82144dc6a0ad0fb0cf9cf867cce8cc9ba1",
+      "nodes": 12,
+      "callEdges": 9,
+      "reasons": {
+        "JAVA_DECLARATION": 9
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 9,
+      "statuses": {
+        "DECLARED": 4,
+        "UNSUPPORTED": 5
+      },
+      "evidenceReferences": 19,
+      "traces": 1,
+      "diagnostics": [
+        "MAPPER_DUPLICATE_STATEMENT demo.CatalogMapper.database: 2"
+      ],
+      "mapperCalls": [
+        {
+          "filePath": "Example.java",
+          "line": 24,
+          "expression": "mapper.find(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.find(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.find",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "sqlText": "SELECT id FROM catalog WHERE id = #{id} AND id > 0",
+          "xmlText": "<select id=\"find\" resultType=\"int\">\n    SELECT id FROM catalog WHERE id = #{id} AND id &gt; 0\n  </select>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.find",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 4,
+              "endLine": 6
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "find(long)",
+              "filePath": "Example.java",
+              "startLine": 9,
+              "endLine": 9
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 25,
+          "expression": "mapper.add(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.add(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.add",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "sqlText": "INSERT INTO catalog (id) VALUES (#{id})",
+          "xmlText": "<insert id=\"add\">\n    INSERT INTO catalog (id) VALUES (#{id})\n  </insert>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.add",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 7,
+              "endLine": 9
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "add(long)",
+              "filePath": "Example.java",
+              "startLine": 10,
+              "endLine": 10
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 26,
+          "expression": "mapper.change(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.change(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.change",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "sqlText": "UPDATE catalog SET active = true WHERE id = #{id}",
+          "xmlText": "<update id=\"change\">\n    UPDATE catalog SET active = true WHERE id = #{id}\n  </update>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.change",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 10,
+              "endLine": 12
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "change(long)",
+              "filePath": "Example.java",
+              "startLine": 11,
+              "endLine": 11
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 27,
+          "expression": "mapper.remove(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.remove(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.remove",
+          "status": "DECLARED",
+          "operation": "DELETE",
+          "statementType": "DELETE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "sqlText": "DELETE FROM catalog WHERE id = #{id}",
+          "xmlText": "<delete id=\"remove\">\n    DELETE FROM catalog WHERE id = #{id}\n  </delete>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.remove",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 13,
+              "endLine": 15
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "remove(long)",
+              "filePath": "Example.java",
+              "startLine": 12,
+              "endLine": 12
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 28,
+          "expression": "mapper.search(\"sample\")",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.search(java.lang.String)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.search",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": "SELECT",
+          "summary": "已定位 XML 声明，但含未解释的配置或动态内容；仅展示原文，不生成最终 SQL。",
+          "sqlText": null,
+          "xmlText": "<select id=\"search\" resultType=\"int\">\n    SELECT id FROM catalog\n    <where><if test=\"name != null\">name = #{name}</if></where>\n  </select>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.search",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 16,
+              "endLine": 19
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "search(String)",
+              "filePath": "Example.java",
+              "startLine": 13,
+              "endLine": 13
+            }
+          ],
+          "diagnostics": [
+            "DYNAMIC_OR_NESTED_SQL_NOT_EVALUATED",
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 29,
+          "expression": "mapper.fragment(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.fragment(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.fragment",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": "SELECT",
+          "summary": "已定位 XML 声明，但含未解释的配置或动态内容；仅展示原文，不生成最终 SQL。",
+          "sqlText": null,
+          "xmlText": "<select id=\"fragment\" resultType=\"int\">\n    SELECT <include refid=\"columns\"/> FROM catalog WHERE id = #{id}\n  </select>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.fragment",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 21,
+              "endLine": 23
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "fragment(long)",
+              "filePath": "Example.java",
+              "startLine": 14,
+              "endLine": 14
+            }
+          ],
+          "diagnostics": [
+            "SQL_FRAGMENT_NOT_EXPANDED",
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 30,
+          "expression": "mapper.substituted(\"name\")",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.substituted(java.lang.String)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.substituted",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": "SELECT",
+          "summary": "已定位 XML 声明，但含未解释的配置或动态内容；仅展示原文，不生成最终 SQL。",
+          "sqlText": null,
+          "xmlText": "<select id=\"substituted\" resultType=\"int\">\n    SELECT ${column} FROM catalog\n  </select>",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.substituted",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 24,
+              "endLine": 26
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "substituted(String)",
+              "filePath": "Example.java",
+              "startLine": 15,
+              "endLine": 15
+            }
+          ],
+          "diagnostics": [
+            "SQL_SUBSTITUTION_NOT_EVALUATED",
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 31,
+          "expression": "mapper.database(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.database(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.database",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": null,
+          "summary": "存在同 namespace/id 的多个语句，未选择数据库分支或资源。",
+          "sqlText": null,
+          "xmlText": null,
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.database",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 27,
+              "endLine": 29
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "demo.CatalogMapper.database",
+              "filePath": "CatalogMapper.xml",
+              "startLine": 30,
+              "endLine": 32
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "database(long)",
+              "filePath": "Example.java",
+              "startLine": 16,
+              "endLine": 16
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_DUPLICATE_STATEMENT"
+          ]
+        },
+        {
+          "filePath": "Example.java",
+          "line": 32,
+          "expression": "mapper.missing(1L)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "Example.java::demo.CatalogMapper.missing(long)",
+          "mapperType": "demo.CatalogMapper",
+          "statementId": "demo.CatalogMapper.missing",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": null,
+          "summary": "快照中没有匹配的 XML 语句；未确认外部资源或注解配置。",
+          "sqlText": null,
+          "xmlText": null,
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "demo.CatalogMapper",
+              "filePath": "Example.java",
+              "startLine": 7,
+              "endLine": 18
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "missing(long)",
+              "filePath": "Example.java",
+              "startLine": 17,
+              "endLine": 17
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_STATEMENT_MISSING"
+          ]
+        }
+      ]
+    },
+    "mybatis-jpetstore": {
+      "snapshotId": "a8fd68bf69c949128917e26820ca55a3e340960b90b29e3c884d0fdfa6ff5064",
+      "nodes": 271,
+      "callEdges": 361,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 91,
+        "JAVA_DECLARATION": 185,
+        "NO_IMPLEMENTATION_CANDIDATE": 27,
+        "SYMBOL_NOT_FOUND": 58
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 27,
+      "statuses": {
+        "DECLARED": 25,
+        "UNSUPPORTED": 2
+      },
+      "evidenceReferences": 57,
+      "traces": 22,
+      "diagnostics": [],
+      "mapperCalls": [
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 53,
+          "expression": "accountMapper.getAccountByUsername(username)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsername(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsername",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsername",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 26,
+              "endLine": 50
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getAccountByUsername(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 33,
+              "endLine": 33
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 67,
+          "expression": "accountMapper.getAccountByUsernameAndPassword(username, password)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsernameAndPassword(java.lang.String, java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsernameAndPassword",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.getAccountByUsernameAndPassword",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 52,
+              "endLine": 77
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getAccountByUsernameAndPassword(String, String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 45,
+              "endLine": 45
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 78,
+          "expression": "accountMapper.insertAccount(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.insertAccount(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.insertAccount",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.insertAccount",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 95,
+              "endLine": 100
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertAccount(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 53,
+              "endLine": 53
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 79,
+          "expression": "accountMapper.insertProfile(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.insertProfile(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.insertProfile",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": "INSERT",
+          "summary": "已定位 XML 声明，但含未解释的配置或动态内容；仅展示原文，不生成最终 SQL。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.insertProfile",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 114,
+              "endLine": 120
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertProfile(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 61,
+              "endLine": 61
+            }
+          ],
+          "diagnostics": [
+            "DYNAMIC_OR_NESTED_SQL_NOT_EVALUATED",
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 80,
+          "expression": "accountMapper.insertSignon(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.insertSignon(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.insertSignon",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.insertSignon",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 127,
+              "endLine": 130
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertSignon(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 69,
+              "endLine": 69
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 91,
+          "expression": "accountMapper.updateAccount(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.updateAccount(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.updateAccount",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.updateAccount",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 79,
+              "endLine": 93
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "updateAccount(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 77,
+              "endLine": 77
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 92,
+          "expression": "accountMapper.updateProfile(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.updateProfile(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.updateProfile",
+          "status": "UNSUPPORTED",
+          "operation": "UNKNOWN",
+          "statementType": "UPDATE",
+          "summary": "已定位 XML 声明，但含未解释的配置或动态内容；仅展示原文，不生成最终 SQL。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.updateProfile",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 102,
+              "endLine": 112
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "updateProfile(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 85,
+              "endLine": 85
+            }
+          ],
+          "diagnostics": [
+            "DYNAMIC_OR_NESTED_SQL_NOT_EVALUATED",
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/AccountService.java",
+          "line": 95,
+          "expression": "accountMapper.updateSignon(account)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java::org.mybatis.jpetstore.mapper.AccountMapper.updateSignon(org.mybatis.jpetstore.domain.Account)",
+          "mapperType": "org.mybatis.jpetstore.mapper.AccountMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.AccountMapper.updateSignon",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 23,
+              "endLine": 95
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.AccountMapper.updateSignon",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/AccountMapper.xml",
+              "startLine": 122,
+              "endLine": 125
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "updateSignon(Account)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/AccountMapper.java",
+              "startLine": 93,
+              "endLine": 93
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 64,
+          "expression": "categoryMapper.getCategoryList()",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java::org.mybatis.jpetstore.mapper.CategoryMapper.getCategoryList()",
+          "mapperType": "org.mybatis.jpetstore.mapper.CategoryMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.CategoryMapper.getCategoryList",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.CategoryMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java",
+              "startLine": 25,
+              "endLine": 44
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.CategoryMapper.getCategoryList",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/CategoryMapper.xml",
+              "startLine": 35,
+              "endLine": 41
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getCategoryList()",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java",
+              "startLine": 32,
+              "endLine": 32
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 76,
+          "expression": "categoryMapper.getCategory(categoryId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java::org.mybatis.jpetstore.mapper.CategoryMapper.getCategory(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.CategoryMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.CategoryMapper.getCategory",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.CategoryMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java",
+              "startLine": 25,
+              "endLine": 44
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.CategoryMapper.getCategory",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/CategoryMapper.xml",
+              "startLine": 26,
+              "endLine": 33
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getCategory(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/CategoryMapper.java",
+              "startLine": 42,
+              "endLine": 42
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 88,
+          "expression": "productMapper.getProduct(productId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java::org.mybatis.jpetstore.mapper.ProductMapper.getProduct(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ProductMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ProductMapper.getProduct",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 25,
+              "endLine": 57
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper.getProduct",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ProductMapper.xml",
+              "startLine": 26,
+              "endLine": 34
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getProduct(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 45,
+              "endLine": 45
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 100,
+          "expression": "productMapper.getProductListByCategory(categoryId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java::org.mybatis.jpetstore.mapper.ProductMapper.getProductListByCategory(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ProductMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ProductMapper.getProductListByCategory",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 25,
+              "endLine": 57
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper.getProductListByCategory",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ProductMapper.xml",
+              "startLine": 36,
+              "endLine": 44
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getProductListByCategory(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 35,
+              "endLine": 35
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 114,
+          "expression": "productMapper.searchProductList(\"%\" + keyword.toLowerCase() + \"%\")",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java::org.mybatis.jpetstore.mapper.ProductMapper.searchProductList(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ProductMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ProductMapper.searchProductList",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 25,
+              "endLine": 57
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ProductMapper.searchProductList",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ProductMapper.xml",
+              "startLine": 46,
+              "endLine": 54
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "searchProductList(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ProductMapper.java",
+              "startLine": 55,
+              "endLine": 55
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 128,
+          "expression": "itemMapper.getItemListByProduct(productId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.getItemListByProduct(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.getItemListByProduct",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.getItemListByProduct",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 26,
+              "endLine": 45
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getItemListByProduct(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 54,
+              "endLine": 54
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 140,
+          "expression": "itemMapper.getItem(itemId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.getItem(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.getItem",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.getItem",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 47,
+              "endLine": 68
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getItem(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 64,
+              "endLine": 64
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/CatalogService.java",
+          "line": 152,
+          "expression": "itemMapper.getInventoryQuantity(itemId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 70,
+              "endLine": 74
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getInventoryQuantity(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 44,
+              "endLine": 44
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 82,
+          "expression": "itemMapper.updateInventoryQuantity(param)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.updateInventoryQuantity(java.util.Map<java.lang.String, java.lang.Object>)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.updateInventoryQuantity",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.updateInventoryQuantity",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 76,
+              "endLine": 80
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "updateInventoryQuantity(Map)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 34,
+              "endLine": 34
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 85,
+          "expression": "orderMapper.insertOrder(order)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java::org.mybatis.jpetstore.mapper.OrderMapper.insertOrder(org.mybatis.jpetstore.domain.Order)",
+          "mapperType": "org.mybatis.jpetstore.mapper.OrderMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.OrderMapper.insertOrder",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 25,
+              "endLine": 63
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper.insertOrder",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/OrderMapper.xml",
+              "startLine": 93,
+              "endLine": 102
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertOrder(Order)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 53,
+              "endLine": 53
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 86,
+          "expression": "orderMapper.insertOrderStatus(order)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java::org.mybatis.jpetstore.mapper.OrderMapper.insertOrderStatus(org.mybatis.jpetstore.domain.Order)",
+          "mapperType": "org.mybatis.jpetstore.mapper.OrderMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.OrderMapper.insertOrderStatus",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 25,
+              "endLine": 63
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper.insertOrderStatus",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/OrderMapper.xml",
+              "startLine": 104,
+              "endLine": 107
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertOrderStatus(Order)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 61,
+              "endLine": 61
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 89,
+          "expression": "lineItemMapper.insertLineItem(lineItem)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java::org.mybatis.jpetstore.mapper.LineItemMapper.insertLineItem(org.mybatis.jpetstore.domain.LineItem)",
+          "mapperType": "org.mybatis.jpetstore.mapper.LineItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.LineItemMapper.insertLineItem",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "INSERT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.LineItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java",
+              "startLine": 25,
+              "endLine": 45
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.LineItemMapper.insertLineItem",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/LineItemMapper.xml",
+              "startLine": 37,
+              "endLine": 40
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "insertLineItem(LineItem)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java",
+              "startLine": 43,
+              "endLine": 43
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 103,
+          "expression": "orderMapper.getOrder(orderId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java::org.mybatis.jpetstore.mapper.OrderMapper.getOrder(int)",
+          "mapperType": "org.mybatis.jpetstore.mapper.OrderMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.OrderMapper.getOrder",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 25,
+              "endLine": 63
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper.getOrder",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/OrderMapper.xml",
+              "startLine": 26,
+              "endLine": 57
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getOrder(int)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 45,
+              "endLine": 45
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 104,
+          "expression": "lineItemMapper.getLineItemsByOrderId(orderId)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java::org.mybatis.jpetstore.mapper.LineItemMapper.getLineItemsByOrderId(int)",
+          "mapperType": "org.mybatis.jpetstore.mapper.LineItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.LineItemMapper.getLineItemsByOrderId",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.LineItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java",
+              "startLine": 25,
+              "endLine": 45
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.LineItemMapper.getLineItemsByOrderId",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/LineItemMapper.xml",
+              "startLine": 26,
+              "endLine": 35
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getLineItemsByOrderId(int)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/LineItemMapper.java",
+              "startLine": 35,
+              "endLine": 35
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 107,
+          "expression": "itemMapper.getItem(lineItem.getItemId())",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.getItem(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.getItem",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.getItem",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 47,
+              "endLine": 68
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getItem(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 64,
+              "endLine": 64
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 108,
+          "expression": "itemMapper.getInventoryQuantity(lineItem.getItemId())",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java::org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.ItemMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 26,
+              "endLine": 66
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.ItemMapper.getInventoryQuantity",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/ItemMapper.xml",
+              "startLine": 70,
+              "endLine": 74
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getInventoryQuantity(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/ItemMapper.java",
+              "startLine": 44,
+              "endLine": 44
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 124,
+          "expression": "orderMapper.getOrdersByUsername(username)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java::org.mybatis.jpetstore.mapper.OrderMapper.getOrdersByUsername(java.lang.String)",
+          "mapperType": "org.mybatis.jpetstore.mapper.OrderMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.OrderMapper.getOrdersByUsername",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 25,
+              "endLine": 63
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.OrderMapper.getOrdersByUsername",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/OrderMapper.xml",
+              "startLine": 59,
+              "endLine": 91
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getOrdersByUsername(String)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/OrderMapper.java",
+              "startLine": 35,
+              "endLine": 35
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 136,
+          "expression": "sequenceMapper.getSequence(new Sequence(name, -1))",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java::org.mybatis.jpetstore.mapper.SequenceMapper.getSequence(org.mybatis.jpetstore.domain.Sequence)",
+          "mapperType": "org.mybatis.jpetstore.mapper.SequenceMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.SequenceMapper.getSequence",
+          "status": "DECLARED",
+          "operation": "READ",
+          "statementType": "SELECT",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.SequenceMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java",
+              "startLine": 23,
+              "endLine": 42
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.SequenceMapper.getSequence",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/SequenceMapper.xml",
+              "startLine": 26,
+              "endLine": 30
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "getSequence(Sequence)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java",
+              "startLine": 33,
+              "endLine": 33
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        },
+        {
+          "filePath": "src/main/java/org/mybatis/jpetstore/service/OrderService.java",
+          "line": 142,
+          "expression": "sequenceMapper.updateSequence(parameterObject)",
+          "resolution": "RESOLVED",
+          "reasonCode": "JAVA_DECLARATION",
+          "target": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java::org.mybatis.jpetstore.mapper.SequenceMapper.updateSequence(org.mybatis.jpetstore.domain.Sequence)",
+          "mapperType": "org.mybatis.jpetstore.mapper.SequenceMapper",
+          "statementId": "org.mybatis.jpetstore.mapper.SequenceMapper.updateSequence",
+          "status": "DECLARED",
+          "operation": "WRITE",
+          "statementType": "UPDATE",
+          "summary": "接口方法与 XML namespace/id 对应；操作类别来自 XML 标签，SQL 为声明文本，未确认运行时执行。",
+          "evidence": [
+            {
+              "kind": "MAPPER_INTERFACE",
+              "label": "org.mybatis.jpetstore.mapper.SequenceMapper",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java",
+              "startLine": 23,
+              "endLine": 42
+            },
+            {
+              "kind": "MAPPER_XML",
+              "label": "org.mybatis.jpetstore.mapper.SequenceMapper.updateSequence",
+              "filePath": "src/main/resources/org/mybatis/jpetstore/mapper/SequenceMapper.xml",
+              "startLine": 32,
+              "endLine": 36
+            },
+            {
+              "kind": "MAPPER_METHOD",
+              "label": "updateSequence(Sequence)",
+              "filePath": "src/main/java/org/mybatis/jpetstore/mapper/SequenceMapper.java",
+              "startLine": 41,
+              "endLine": 41
+            }
+          ],
+          "diagnostics": [
+            "MAPPER_REGISTRATION_NOT_EVALUATED",
+            "PARAMETER_BINDING_AND_RESULT_MAPPING_NOT_EVALUATED",
+            "RUNTIME_SQL_NOT_EVALUATED"
+          ]
+        }
+      ],
+      "sourceCommit": "20055b5b15e353bd8c91551589266136069993c3"
+    }
+  }
+}

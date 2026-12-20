@@ -1,0 +1,384 @@
+{
+  "analyzerVersion": "0.6.0",
+  "generatedUtc": "2026-12-09T01:06:51.057Z",
+  "samples": {
+    "shop": {
+      "snapshotId": "eb78b231905b0a770170b0999ad26dc698d536847ffbdd64b5befe0a61e12f3d",
+      "nodes": 8,
+      "callEdges": 4,
+      "reasons": {
+        "JAVA_DECLARATION": 2,
+        "NO_IMPLEMENTATION_CANDIDATE": 1,
+        "SPRING_CANDIDATE": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 1,
+      "searchChecks": 4,
+      "reverseChecks": 4,
+      "reverseEdges": 4,
+      "entryPaths": 4,
+      "truncated": 0,
+      "evidenceChecks": 3,
+      "examples": [
+        {
+          "root": "demo.DefaultOrderService.place(long, int)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/OrderController.java::demo.OrderController.create(long, int)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.OrderService.place(long, int)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/OrderController.java::demo.OrderController.create(long, int)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.StockMapper.decrease(long, int)",
+          "edges": 2,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/OrderController.java::demo.OrderController.create(long, int)",
+              "steps": 2
+            }
+          ],
+          "truncated": false
+        }
+      ]
+    },
+    "resolution": {
+      "snapshotId": "8bb3f9d83e8299f9e8976049132f7b068334237fa465d96c0b53a41c558f1b98",
+      "nodes": 14,
+      "callEdges": 8,
+      "reasons": {
+        "AMBIGUOUS_OVERLOAD": 1,
+        "EXTERNAL_DECLARATION": 1,
+        "JAVA_DECLARATION": 4,
+        "SPRING_CANDIDATE": 1,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 0,
+      "searchChecks": 9,
+      "reverseChecks": 9,
+      "reverseEdges": 5,
+      "entryPaths": 6,
+      "truncated": 0,
+      "evidenceChecks": 0,
+      "examples": [
+        {
+          "root": "demo.Worker.work()",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/ResolutionCases.java::demo.ResolutionCases.run(String, MissingDependency)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.SecondWorker.work()",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/ResolutionCases.java::demo.ResolutionCases.run(String, MissingDependency)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.Base.inherited()",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/demo/ResolutionCases.java::demo.ResolutionCases.run(String, MissingDependency)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        }
+      ]
+    },
+    "gs-rest-service/complete": {
+      "snapshotId": "7d02c2f930de5c0b7fb929a13d29505743ad1f1fa74e1661d9825381880f08d3",
+      "nodes": 4,
+      "callEdges": 3,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 2,
+        "SYMBOL_NOT_FOUND": 1
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 0,
+      "searchChecks": 2,
+      "reverseChecks": 2,
+      "reverseEdges": 0,
+      "entryPaths": 1,
+      "truncated": 0,
+      "evidenceChecks": 0,
+      "examples": [],
+      "sourceCommit": "331517b6d0d187f470523a4386d3ad915cdd5408"
+    },
+    "spring-petclinic": {
+      "snapshotId": "50c2930fce9b18131e8aeb1390167354a0a5dd92cc30766ed656d578e77aaf85",
+      "nodes": 111,
+      "callEdges": 258,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 164,
+        "JAVA_DECLARATION": 84,
+        "NO_IMPLEMENTATION_CANDIDATE": 10
+      },
+      "repositoryDataAccess": 15,
+      "mapperSites": 0,
+      "searchChecks": 79,
+      "reverseChecks": 86,
+      "reverseEdges": 135,
+      "entryPaths": 65,
+      "truncated": 0,
+      "evidenceChecks": 13,
+      "examples": [
+        {
+          "root": "org.springframework.samples.petclinic.model.BaseEntity.getId()",
+          "edges": 19,
+          "entries": [
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::org.springframework.samples.petclinic.owner.OwnerController.processCreationForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::org.springframework.samples.petclinic.owner.OwnerController.processFindForm(int, org.springframework.samples.petclinic.owner.Owner, org.springframework.validation.BindingResult, org.springframework.ui.Model, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::org.springframework.samples.petclinic.owner.OwnerController.processUpdateOwnerForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.validation.BindingResult, int, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.initCreationForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.ui.ModelMap)",
+              "steps": 2
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.processCreationForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.samples.petclinic.owner.Pet, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 2
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.processUpdateForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.samples.petclinic.owner.Pet, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java::org.springframework.samples.petclinic.owner.VisitController.processNewVisitForm(org.springframework.samples.petclinic.owner.Owner, int, org.springframework.samples.petclinic.owner.Visit, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 3
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "org.springframework.samples.petclinic.model.BaseEntity.setId(java.lang.Integer)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::org.springframework.samples.petclinic.owner.OwnerController.processUpdateOwnerForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.validation.BindingResult, int, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "org.springframework.samples.petclinic.model.BaseEntity.isNew()",
+          "edges": 19,
+          "entries": [
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.initCreationForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.ui.ModelMap)",
+              "steps": 2
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.processCreationForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.samples.petclinic.owner.Pet, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::org.springframework.samples.petclinic.owner.PetController.processUpdateForm(org.springframework.samples.petclinic.owner.Owner, org.springframework.samples.petclinic.owner.Pet, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 2
+            },
+            {
+              "entry": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java::org.springframework.samples.petclinic.owner.VisitController.processNewVisitForm(org.springframework.samples.petclinic.owner.Owner, int, org.springframework.samples.petclinic.owner.Visit, org.springframework.validation.BindingResult, org.springframework.web.servlet.mvc.support.RedirectAttributes)",
+              "steps": 3
+            }
+          ],
+          "truncated": false
+        }
+      ],
+      "sourceCommit": "1a87d2987d2cb7bd4247859db286b068cad1c40c"
+    },
+    "repository-demo": {
+      "snapshotId": "49122b2e7ba89e47847f235936a18f8a1222ee7adf69e3b0f687685d894b1b06",
+      "nodes": 10,
+      "callEdges": 9,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 1,
+        "JAVA_DECLARATION": 4,
+        "NO_IMPLEMENTATION_CANDIDATE": 4
+      },
+      "repositoryDataAccess": 5,
+      "mapperSites": 0,
+      "searchChecks": 5,
+      "reverseChecks": 5,
+      "reverseEdges": 4,
+      "entryPaths": 5,
+      "truncated": 0,
+      "evidenceChecks": 11,
+      "examples": [
+        {
+          "root": "demo.CustomerRepository.findByNameStartingWithAndActiveTrue(java.lang.String)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CustomerController.list()",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.CustomerRepository.named(java.lang.String)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CustomerController.list()",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.CustomerRepository.erase(java.lang.String)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CustomerController.list()",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        }
+      ]
+    },
+    "mybatis-demo": {
+      "snapshotId": "f8bbf46a70be700500a475f4ecf16103d945b26066c10c26fc835a34b014d42c",
+      "nodes": 12,
+      "callEdges": 9,
+      "reasons": {
+        "JAVA_DECLARATION": 9
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 9,
+      "searchChecks": 10,
+      "reverseChecks": 10,
+      "reverseEdges": 9,
+      "entryPaths": 10,
+      "truncated": 0,
+      "evidenceChecks": 19,
+      "examples": [
+        {
+          "root": "demo.CatalogMapper.find(long)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CatalogController.inspect(demo.CatalogMapper)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.CatalogMapper.add(long)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CatalogController.inspect(demo.CatalogMapper)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        },
+        {
+          "root": "demo.CatalogMapper.change(long)",
+          "edges": 1,
+          "entries": [
+            {
+              "entry": "Example.java::demo.CatalogController.inspect(demo.CatalogMapper)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        }
+      ]
+    },
+    "mybatis-jpetstore": {
+      "snapshotId": "99c929a63f8b91f7d15c1b52504392b1f2e6914f5c1f19eef925c14332a34440",
+      "nodes": 271,
+      "callEdges": 361,
+      "reasons": {
+        "EXTERNAL_DECLARATION": 91,
+        "JAVA_DECLARATION": 185,
+        "NO_IMPLEMENTATION_CANDIDATE": 27,
+        "SYMBOL_NOT_FOUND": 58
+      },
+      "repositoryDataAccess": 0,
+      "mapperSites": 27,
+      "searchChecks": 244,
+      "reverseChecks": 244,
+      "reverseEdges": 273,
+      "entryPaths": 170,
+      "truncated": 0,
+      "evidenceChecks": 57,
+      "examples": [
+        {
+          "root": "MavenWrapperDownloader.downloadFileFromURL(java.net.URL, java.nio.file.Path)",
+          "edges": 1,
+          "entries": [],
+          "truncated": false
+        },
+        {
+          "root": "MavenWrapperDownloader.log(java.lang.String)",
+          "edges": 6,
+          "entries": [],
+          "truncated": false
+        },
+        {
+          "root": "org.mybatis.jpetstore.domain.Account.getUsername()",
+          "edges": 9,
+          "entries": [
+            {
+              "entry": "src/main/java/org/mybatis/jpetstore/web/controllers/AccountController.java::org.mybatis.jpetstore.web.controllers.AccountController.editAccount(Account, HttpSession)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/mybatis/jpetstore/web/controllers/OrderController.java::org.mybatis.jpetstore.web.controllers.OrderController.listOrders(HttpSession, Model)",
+              "steps": 1
+            },
+            {
+              "entry": "src/main/java/org/mybatis/jpetstore/web/controllers/OrderController.java::org.mybatis.jpetstore.web.controllers.OrderController.newOrderForm(HttpSession, Model)",
+              "steps": 2
+            },
+            {
+              "entry": "src/main/java/org/mybatis/jpetstore/web/controllers/OrderController.java::org.mybatis.jpetstore.web.controllers.OrderController.viewOrder(int, HttpSession, Model)",
+              "steps": 1
+            }
+          ],
+          "truncated": false
+        }
+      ],
+      "sourceCommit": "20055b5b15e353bd8c91551589266136069993c3"
+    }
+  }
+}

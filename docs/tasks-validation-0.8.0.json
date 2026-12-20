@@ -1,0 +1,18 @@
+{
+  "applicationVersion": "0.8.0",
+  "generatedUtc": "2026-12-09T06:23:00.662Z",
+  "checks": [
+    "real async success",
+    "running stage display",
+    "reload task bookmark",
+    "auto open snapshot",
+    "late poll after snapshot navigation",
+    "real failure",
+    "retry provenance",
+    "failed reload",
+    "poll error recovery",
+    "task list",
+    "390px layout"
+  ],
+  "pageErrors": []
+}

@@ -1,0 +1,51 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const { readFile, mkdir } = require('node:fs/promises');
+(async () => {
+  const paths = JSON.parse((await readFile('dependencies/petclinic-4.2.0/classpath.json', 'utf8')).replace(/^\uFEFF/, ''));
+  const browser = await chromium.launch({ channel: 'msedge', headless: true });
+  try {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 1100 } });
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.goto(process.env.CODEATLAS_URL || 'http://127.0.0.1:18087');
+    await page.locator('#path').fill('../samples/repository-demo');
+    await page.locator('form summary').click();
+    await page.locator('#dependency-paths').fill(paths.join('\n'));
+    await page.locator('#submit').click();
+    await page.waitForFunction(() => document.querySelector('#status').textContent.includes('已完成'), { timeout: 60000 });
+    await page.waitForFunction(() => document.querySelectorAll('.data-access').length >= 5);
+    const sections = page.locator('.data-access');
+    assert.match(await sections.allTextContents().then(t => t.join('\n')), /静态候选[\s\S]*demo.Customer/);
+    assert.ok(await sections.filter({ hasText: 'name 开头匹配' }).count());
+    assert.ok(await sections.filter({ hasText: 'AND active 为真' }).count());
+    assert.ok(await sections.filter({ hasText: '暂无法解释' }).count());
+    assert.ok(await page.locator('.query-text').filter({ hasText: 'select c from Customer c' }).count());
+    assert.ok(await page.locator('.query-text').filter({ hasText: 'delete from customer' }).count());
+    const derived = sections.filter({ hasText: 'name 开头匹配' }).first();
+    await derived.locator('summary').click();
+    const fieldLink = derived.locator('.evidence-link').filter({ hasText: /^name ·/ }).first();
+    await fieldLink.click();
+    await page.waitForFunction(() => document.querySelector('#source').textContent.includes('String name;'));
+    assert.ok(await page.locator('#source .highlight').count());
+    await page.locator('#repository-title').click();
+    assert.match(await page.locator('#repositories').innerText(), /CustomerRepository → demo.Customer/);
+    await page.locator('#reason-filter').selectOption('EXTERNAL_DECLARATION');
+    assert.ok(await page.locator('.data-access').filter({ hasText: '操作类别：读取' }).count());
+    await page.locator('#reason-filter').selectOption('');
+    await mkdir('backend/target/validation-0.4.0', { recursive: true });
+    await page.screenshot({ path: 'backend/target/validation-0.4.0/repository-desktop.png', fullPage: true });
+    await page.setViewportSize({ width: 390, height: 844 });
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    await page.screenshot({ path: 'backend/target/validation-0.4.0/repository-mobile.png', fullPage: true });
+    // Changing repositories must clear the previous semantic view.
+    await page.locator('#path').fill('../samples/shop');
+    await page.locator('#dependency-paths').fill('');
+    await page.locator('#submit').click();
+    await page.waitForFunction(() => document.querySelector('#status').textContent.includes('已完成 shop'));
+    assert.equal(await page.locator('.data-access:not(.mapper-access)').count(), 0);
+    assert.match(await page.locator('#repositories').innerText(), /未识别到/);
+    assert.deepEqual(errors, []);
+    console.log('Repository UI passed: entity links, CRUD, predicates, JPQL/SQL, unsupported diagnostics, evidence navigation, filters, mobile and reset.');
+  } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });
